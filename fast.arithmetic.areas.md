@@ -6,7 +6,7 @@
 
 Namespace: FAST.Arithmetic
 
-```csharp
+```cs
 public static class areas
 ```
 

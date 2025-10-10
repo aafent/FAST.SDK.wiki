@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -97,4 +97,4 @@ System.string
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

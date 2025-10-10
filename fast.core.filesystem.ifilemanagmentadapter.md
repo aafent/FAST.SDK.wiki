@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -99,4 +99,4 @@ FileStream getFileStream(string destinationFolderPath, string untrustedFileName)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

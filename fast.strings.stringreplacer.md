@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -449,4 +449,4 @@ public string substitute(string commandsSyntax, string input)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

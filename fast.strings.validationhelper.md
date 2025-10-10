@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -141,4 +141,4 @@ string to check if is Alpha or Numeric
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

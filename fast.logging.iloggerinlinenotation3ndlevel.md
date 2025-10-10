@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -58,4 +58,4 @@ IloggerInlineNotation2ndLevel extra(string extra)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

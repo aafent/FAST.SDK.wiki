@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -72,4 +72,4 @@ public string mapASCII(string inputExpression)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

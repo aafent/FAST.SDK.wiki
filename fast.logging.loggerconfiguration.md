@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -307,4 +307,4 @@ public void writeLineToOriginalConsole(string line)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

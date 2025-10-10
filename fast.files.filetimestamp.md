@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -109,4 +109,4 @@ public static string getStampAsID(string preallocateInFolderPath, string fileNam
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

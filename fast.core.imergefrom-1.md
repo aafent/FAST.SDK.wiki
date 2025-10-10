@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -36,4 +36,4 @@ void mergeFrom(T dest)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -65,4 +65,4 @@ public string decrypt(string encryptedString)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

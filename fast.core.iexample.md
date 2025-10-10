@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -31,4 +31,4 @@ Full file path
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

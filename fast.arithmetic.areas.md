@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -108,4 +108,4 @@ public static double areaByCoordinates(geoCoordinate[] coords)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

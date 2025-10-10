@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -72,4 +72,4 @@ void forget(IFastGlobals globals)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

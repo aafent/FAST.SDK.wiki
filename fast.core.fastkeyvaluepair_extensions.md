@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -63,4 +63,4 @@ Dictionary&lt;TKey, TValue&gt;<br>
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

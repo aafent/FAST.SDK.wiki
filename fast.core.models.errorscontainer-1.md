@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -173,4 +173,4 @@ public errorsContainer<T> copyTo(errorsContainer<T> destination)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

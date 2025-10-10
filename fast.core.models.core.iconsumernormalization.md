@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -26,4 +26,4 @@ void consumerNormalization(Func<int> ext)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

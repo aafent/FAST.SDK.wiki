@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -92,4 +92,4 @@ public stringCollectionResponse()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

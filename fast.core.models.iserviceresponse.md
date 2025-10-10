@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -40,4 +40,4 @@ void copyFrom<T>(errorsContainer<T> source)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

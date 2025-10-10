@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -200,4 +200,4 @@ True:reset the position of the input and output position to 0, False:do not, def
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

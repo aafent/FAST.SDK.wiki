@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -39,4 +39,4 @@ Optional, Merge with the destination values. Default is: true
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

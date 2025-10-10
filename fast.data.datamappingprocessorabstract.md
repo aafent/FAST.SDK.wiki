@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -324,4 +324,4 @@ Boolean, true if the mapping succeeds
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -27,4 +27,4 @@ public void Dispose()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

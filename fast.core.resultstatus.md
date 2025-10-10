@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -136,4 +136,4 @@ public static resultStatus succeed()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -47,4 +47,4 @@ public synonymsAttribute(String[] columnNames)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

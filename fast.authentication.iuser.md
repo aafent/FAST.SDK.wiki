@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -46,4 +46,4 @@ public abstract ISession activeSession { get; }
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

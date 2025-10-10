@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -173,4 +173,4 @@ Type, the type of the input
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

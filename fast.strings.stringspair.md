@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -198,4 +198,4 @@ IEnumerable, the enumerable collection
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

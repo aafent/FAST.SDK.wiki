@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -61,4 +61,4 @@ TResult<br>
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

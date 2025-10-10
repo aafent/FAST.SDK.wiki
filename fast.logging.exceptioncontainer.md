@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -107,4 +107,4 @@ public Exception toException()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -105,4 +105,4 @@ public markdownOptions()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

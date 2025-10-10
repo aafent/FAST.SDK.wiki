@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -97,4 +97,4 @@ public fastExtensionAttribute(string toDo, string note)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

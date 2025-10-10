@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -451,4 +451,4 @@ Boolean, true if the name is a variable
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

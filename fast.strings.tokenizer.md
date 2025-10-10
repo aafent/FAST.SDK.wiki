@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -183,4 +183,4 @@ public static IEnumerable<string> tokenizeLikeMacroCommands(string input)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

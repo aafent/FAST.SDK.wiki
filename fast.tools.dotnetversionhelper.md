@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -43,4 +43,4 @@ public static string getDotNetVersion()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

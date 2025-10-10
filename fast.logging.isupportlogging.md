@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -36,4 +36,4 @@ public abstract Ilogger logger { set; }
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

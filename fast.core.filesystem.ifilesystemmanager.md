@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -330,4 +330,4 @@ fsCommandStatus writeToTextFile(string destinationFolder, string fileName, strin
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

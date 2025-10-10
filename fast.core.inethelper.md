@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -429,4 +429,4 @@ MemoryStream,if succeed, null if an error when the exceptions are hidden
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

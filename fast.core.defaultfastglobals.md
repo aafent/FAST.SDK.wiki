@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -194,4 +194,4 @@ variablesBuffer with the locations as variables
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

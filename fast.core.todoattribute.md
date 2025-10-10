@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -55,4 +55,4 @@ public toDoAttribute(string note)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

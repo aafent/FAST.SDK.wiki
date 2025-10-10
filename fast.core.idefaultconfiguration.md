@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -30,4 +30,4 @@ public abstract string defaultConfigFileName { get; }
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

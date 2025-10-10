@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -46,4 +46,4 @@ void add(string name, Func<string, object, object> addOnMethod)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

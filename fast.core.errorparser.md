@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -521,4 +521,4 @@ the destination
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

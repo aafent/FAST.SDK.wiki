@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -23,4 +23,4 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/system.icom
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

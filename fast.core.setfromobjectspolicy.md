@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -57,4 +57,4 @@ public setFromObjectsPolicy()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

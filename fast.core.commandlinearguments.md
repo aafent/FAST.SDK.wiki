@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -49,4 +49,4 @@ public commandLineArguments(String[] args, bool bypassArgument0)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

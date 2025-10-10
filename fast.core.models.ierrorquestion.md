@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -28,4 +28,4 @@ public abstract bool hasError { get; set; }
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

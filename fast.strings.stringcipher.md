@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -103,4 +103,4 @@ public static string createMD5(string input)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -97,4 +97,4 @@ public static string toString(contentModel input)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

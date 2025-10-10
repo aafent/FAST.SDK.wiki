@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -156,4 +156,4 @@ void warning(string message, string source, string extra)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -240,4 +240,4 @@ public static string md5(Stream inputStream, bool standardFormat)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

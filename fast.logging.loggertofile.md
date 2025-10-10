@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -92,4 +92,4 @@ public void write(levels level, string source, string message, string extra, Exc
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

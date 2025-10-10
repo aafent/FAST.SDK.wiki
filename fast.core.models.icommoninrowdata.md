@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -26,4 +26,4 @@ public abstract string tag { get; set; }
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

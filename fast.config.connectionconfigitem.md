@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -146,4 +146,4 @@ String, the provider
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

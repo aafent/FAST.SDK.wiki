@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -1036,4 +1036,4 @@ The anonynous function with one string argument as input where is the chunk
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

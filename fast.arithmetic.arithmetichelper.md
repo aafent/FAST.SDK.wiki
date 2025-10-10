@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -84,4 +84,4 @@ public static double rad(double deg)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

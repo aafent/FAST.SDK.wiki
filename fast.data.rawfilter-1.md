@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -158,4 +158,4 @@ right part
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

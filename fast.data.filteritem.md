@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -68,4 +68,4 @@ public string ToString()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -77,4 +77,4 @@ True if the variable exists
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

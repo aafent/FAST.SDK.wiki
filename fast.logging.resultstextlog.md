@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -99,4 +99,4 @@ public static resultsTextLog empty()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

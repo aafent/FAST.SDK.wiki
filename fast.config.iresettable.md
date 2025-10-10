@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -20,4 +20,4 @@ void reset()
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

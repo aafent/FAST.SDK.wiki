@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -70,4 +70,4 @@ public bool tryMapping(bool isIncoming, string identifier, string args, object i
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

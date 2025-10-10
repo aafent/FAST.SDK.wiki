@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -35,4 +35,4 @@ modelType<br>
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

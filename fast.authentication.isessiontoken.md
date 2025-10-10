@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -80,4 +80,4 @@ void setUser(string name, string password)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

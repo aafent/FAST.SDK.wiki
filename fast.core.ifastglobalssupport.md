@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -30,4 +30,4 @@ void bindFastGlobalsTo(IFastGlobalsSupport destination)
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

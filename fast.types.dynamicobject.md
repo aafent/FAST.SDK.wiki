@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -311,4 +311,4 @@ The dynamicObject
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

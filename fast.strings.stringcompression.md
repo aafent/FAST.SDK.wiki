@@ -1,4 +1,4 @@
-[`< Back`](./)
+[`< Back`](./index)
 
 ---
 
@@ -51,4 +51,4 @@ String to decompress.
 
 ---
 
-[`< Back`](./)
+[`< Back`](./index)

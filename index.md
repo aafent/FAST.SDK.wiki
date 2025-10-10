@@ -2,420 +2,420 @@
 
 ## FAST.Arithmetic
 
-[areas](./fast/arithmetic/areas)
+[areas](./fast.arithmetic.areas)
 
-[arithmeticHelper](./fast/arithmetic/arithmetichelper)
+[arithmeticHelper](./fast.arithmetic.arithmetichelper)
 
-[geoCoordinate](./fast/arithmetic/geocoordinate)
+[geoCoordinate](./fast.arithmetic.geocoordinate)
 
 ## FAST.Authentication
 
-[fastCredentialsElementary](./fast/authentication/fastcredentialselementary)
+[fastCredentialsElementary](./fast.authentication.fastcredentialselementary)
 
-[ISession](./fast/authentication/isession)
+[ISession](./fast.authentication.isession)
 
-[ISessionID](./fast/authentication/isessionid)
+[ISessionID](./fast.authentication.isessionid)
 
-[IsessionToken](./fast/authentication/isessiontoken)
+[IsessionToken](./fast.authentication.isessiontoken)
 
-[IUser](./fast/authentication/iuser)
+[IUser](./fast.authentication.iuser)
 
-[sessionID](./fast/authentication/sessionid)
+[sessionID](./fast.authentication.sessionid)
 
-[sessionToken](./fast/authentication/sessiontoken)
+[sessionToken](./fast.authentication.sessiontoken)
 
 ## FAST.Config
 
-[connectionConfigItem](./fast/config/connectionconfigitem)
+[connectionConfigItem](./fast.config.connectionconfigitem)
 
-[Iresettable](./fast/config/iresettable)
+[Iresettable](./fast.config.iresettable)
 
 ## FAST.Core
 
-[anonymousHelper](./fast/core/anonymoushelper)
+[anonymousHelper](./fast.core.anonymoushelper)
 
-[baseSerializer](./fast/core/baseserializer)
+[baseSerializer](./fast.core.baseserializer)
 
-[claimHelper](./fast/core/claimhelper)
+[claimHelper](./fast.core.claimhelper)
 
-[commandLineArguments](./fast/core/commandlinearguments)
+[commandLineArguments](./fast.core.commandlinearguments)
 
-[commandLineExecutor](./fast/core/commandlineexecutor)
+[commandLineExecutor](./fast.core.commandlineexecutor)
 
-[defaultFASTGlobals](./fast/core/defaultfastglobals)
+[defaultFASTGlobals](./fast.core.defaultfastglobals)
 
-[defaultFASTGlobalsAbstract](./fast/core/defaultfastglobalsabstract)
+[defaultFASTGlobalsAbstract](./fast.core.defaultfastglobalsabstract)
 
-[defaultFASTGlobalsVer2Abstract](./fast/core/defaultfastglobalsver2abstract)
+[defaultFASTGlobalsVer2Abstract](./fast.core.defaultfastglobalsver2abstract)
 
-[dynamicInvokation](./fast/core/dynamicinvokation)
+[dynamicInvokation](./fast.core.dynamicinvokation)
 
-[emptyObject](./fast/core/emptyobject)
+[emptyObject](./fast.core.emptyobject)
 
-[enumHelper](./fast/core/enumhelper)
+[enumHelper](./fast.core.enumhelper)
 
-[errorParser](./fast/core/errorparser)
+[errorParser](./fast.core.errorparser)
 
-[ExpandoJSONConverter](./fast/core/expandojsonconverter)
+[ExpandoJSONConverter](./fast.core.expandojsonconverter)
 
-[fastBaseException](./fast/core/fastbaseexception)
+[fastBaseException](./fast.core.fastbaseexception)
 
-[fastComponent](./fast/core/fastcomponent)
+[fastComponent](./fast.core.fastcomponent)
 
-[fastDisposable](./fast/core/fastdisposable)
+[fastDisposable](./fast.core.fastdisposable)
 
-[fastExtensionAttribute](./fast/core/fastextensionattribute)
+[fastExtensionAttribute](./fast.core.fastextensionattribute)
 
-[fastFiles](./fast/core/fastfiles)
+[fastFiles](./fast.core.fastfiles)
 
-[fastFileVersions](./fast/core/fastfileversions)
+[fastFileVersions](./fast.core.fastfileversions)
 
-[fastInformation](./fast/core/fastinformation)
+[fastInformation](./fast.core.fastinformation)
 
-[fastKeyValuePair_Extensions](./fast/core/fastkeyvaluepair_extensions)
+[fastKeyValuePair_Extensions](./fast.core.fastkeyvaluepair_extensions)
 
-[FastKeyValuePair&lt;TKey, TValue&gt;](./fast/core/fastkeyvaluepair-2)
+[FastKeyValuePair&lt;TKey, TValue&gt;](./fast.core.fastkeyvaluepair-2)
 
-[fastLocations](./fast/core/fastlocations)
+[fastLocations](./fast.core.fastlocations)
 
-[genericsHelper](./fast/core/genericshelper)
+[genericsHelper](./fast.core.genericshelper)
 
-[IcopyTo&lt;T&gt;](./fast/core/icopyto-1)
+[IcopyTo&lt;T&gt;](./fast.core.icopyto-1)
 
-[IcurrentDatetimeRetriever](./fast/core/icurrentdatetimeretriever)
+[IcurrentDatetimeRetriever](./fast.core.icurrentdatetimeretriever)
 
-[IdataCacheElement](./fast/core/idatacacheelement)
+[IdataCacheElement](./fast.core.idatacacheelement)
 
-[IdefaultConfiguration](./fast/core/idefaultconfiguration)
+[IdefaultConfiguration](./fast.core.idefaultconfiguration)
 
-[IemptyObject](./fast/core/iemptyobject)
+[IemptyObject](./fast.core.iemptyobject)
 
-[Iexample](./fast/core/iexample)
+[Iexample](./fast.core.iexample)
 
-[IFastGlobals](./fast/core/ifastglobals)
+[IFastGlobals](./fast.core.ifastglobals)
 
-[IFastGlobalsSupport](./fast/core/ifastglobalssupport)
+[IFastGlobalsSupport](./fast.core.ifastglobalssupport)
 
-[IFastGlobalsUsingOnlySupport](./fast/core/ifastglobalsusingonlysupport)
+[IFastGlobalsUsingOnlySupport](./fast.core.ifastglobalsusingonlysupport)
 
-[IFastGlobalsVer2](./fast/core/ifastglobalsver2)
+[IFastGlobalsVer2](./fast.core.ifastglobalsver2)
 
-[ImergeFrom&lt;T&gt;](./fast/core/imergefrom-1)
+[ImergeFrom&lt;T&gt;](./fast.core.imergefrom-1)
 
-[IModelContainer&lt;modelType&gt;](./fast/core/imodelcontainer-1)
+[IModelContainer&lt;modelType&gt;](./fast.core.imodelcontainer-1)
 
-[InamedVariablesContainer](./fast/core/inamedvariablescontainer)
+[InamedVariablesContainer](./fast.core.inamedvariablescontainer)
 
-[inetHelper](./fast/core/inethelper)
+[inetHelper](./fast.core.inethelper)
 
-[IniceToInstantiateOnConstructor](./fast/core/inicetoinstantiateonconstructor)
+[IniceToInstantiateOnConstructor](./fast.core.inicetoinstantiateonconstructor)
 
-[IResultStatus](./fast/core/iresultstatus)
+[IResultStatus](./fast.core.iresultstatus)
 
-[IvariablesContainer](./fast/core/ivariablescontainer)
+[IvariablesContainer](./fast.core.ivariablescontainer)
 
-[javaScriptSerializer](./fast/core/javascriptserializer)
+[javaScriptSerializer](./fast.core.javascriptserializer)
 
-[json](./fast/core/json)
+[json](./fast.core.json)
 
-[jsonSerializer](./fast/core/jsonserializer)
+[jsonSerializer](./fast.core.jsonserializer)
 
-[keyValuePairCollection&lt;KType, VType&gt;](./fast/core/keyvaluepaircollection-2)
+[keyValuePairCollection&lt;KType, VType&gt;](./fast.core.keyvaluepaircollection-2)
 
-[listTypes](./fast/core/listtypes)
+[listTypes](./fast.core.listtypes)
 
-[loc](./fast/core/loc)
+[loc](./fast.core.loc)
 
-[objectCache](./fast/core/objectcache)
+[objectCache](./fast.core.objectcache)
 
-[reflectionHelper](./fast/core/reflectionhelper)
+[reflectionHelper](./fast.core.reflectionhelper)
 
-[resultStatus](./fast/core/resultstatus)
+[resultStatus](./fast.core.resultstatus)
 
-[serializer&lt;T&gt;](./fast/core/serializer-1)
+[serializer&lt;T&gt;](./fast.core.serializer-1)
 
-[setFromObjectsPolicy](./fast/core/setfromobjectspolicy)
+[setFromObjectsPolicy](./fast.core.setfromobjectspolicy)
 
-[streamHelper](./fast/core/streamhelper)
+[streamHelper](./fast.core.streamhelper)
 
-[string_Extensions](./fast/core/string_extensions)
+[string_Extensions](./fast.core.string_extensions)
 
-[stringCollectionResponse](./fast/core/stringcollectionresponse)
+[stringCollectionResponse](./fast.core.stringcollectionresponse)
 
-[stringResponse](./fast/core/stringresponse)
+[stringResponse](./fast.core.stringresponse)
 
-[synonymsAttribute](./fast/core/synonymsattribute)
+[synonymsAttribute](./fast.core.synonymsattribute)
 
-[toDoAttribute](./fast/core/todoattribute)
+[toDoAttribute](./fast.core.todoattribute)
 
-[typeHelper](./fast/core/typehelper)
+[typeHelper](./fast.core.typehelper)
 
-[variablesContainer](./fast/core/variablescontainer)
+[variablesContainer](./fast.core.variablescontainer)
 
-[variablesContainer_Extensions](./fast/core/variablescontainer_extensions)
+[variablesContainer_Extensions](./fast.core.variablescontainer_extensions)
 
-[variablesValue](./fast/core/variablesvalue)
+[variablesValue](./fast.core.variablesvalue)
 
 ## FAST.Core.FileSystem
 
-[baseFileSystemContexManager](./fast/core/filesystem/basefilesystemcontexmanager)
+[baseFileSystemContexManager](./fast.core.filesystem.basefilesystemcontexmanager)
 
-[fsCommandStatus](./fast/core/filesystem/fscommandstatus)
+[fsCommandStatus](./fast.core.filesystem.fscommandstatus)
 
-[IfileManagmentAdapter](./fast/core/filesystem/ifilemanagmentadapter)
+[IfileManagmentAdapter](./fast.core.filesystem.ifilemanagmentadapter)
 
-[IfileSystemEntityModel](./fast/core/filesystem/ifilesystementitymodel)
+[IfileSystemEntityModel](./fast.core.filesystem.ifilesystementitymodel)
 
-[IfileSystemManager](./fast/core/filesystem/ifilesystemmanager)
+[IfileSystemManager](./fast.core.filesystem.ifilesystemmanager)
 
-[IlibraryItem](./fast/core/filesystem/ilibraryitem)
+[IlibraryItem](./fast.core.filesystem.ilibraryitem)
 
-[libraryItem](./fast/core/filesystem/libraryitem)
+[libraryItem](./fast.core.filesystem.libraryitem)
 
 ## FAST.Core.Interfaces
 
-[IFastGlobalsHomeFolder](./fast/core/interfaces/ifastglobalshomefolder)
+[IFastGlobalsHomeFolder](./fast.core.interfaces.ifastglobalshomefolder)
 
 ## FAST.Core.Models
 
-[elementaryErrorContainer](./fast/core/models/elementaryerrorcontainer)
+[elementaryErrorContainer](./fast.core.models.elementaryerrorcontainer)
 
-[elementaryMultiErrorContainer](./fast/core/models/elementarymultierrorcontainer)
+[elementaryMultiErrorContainer](./fast.core.models.elementarymultierrorcontainer)
 
-[errorItem](./fast/core/models/erroritem)
+[errorItem](./fast.core.models.erroritem)
 
-[errorsContainer](./fast/core/models/errorscontainer)
+[errorsContainer](./fast.core.models.errorscontainer)
 
-[errorsContainer&lt;T&gt;](./fast/core/models/errorscontainer-1)
+[errorsContainer&lt;T&gt;](./fast.core.models.errorscontainer-1)
 
-[errorTypes](./fast/core/models/errortypes)
+[errorTypes](./fast.core.models.errortypes)
 
-[IcommonInRowData](./fast/core/models/icommoninrowdata)
+[IcommonInRowData](./fast.core.models.icommoninrowdata)
 
-[IdataFoundQuestion](./fast/core/models/idatafoundquestion)
+[IdataFoundQuestion](./fast.core.models.idatafoundquestion)
 
-[IerrorCarrier](./fast/core/models/ierrorcarrier)
+[IerrorCarrier](./fast.core.models.ierrorcarrier)
 
-[IerrorExtractor](./fast/core/models/ierrorextractor)
+[IerrorExtractor](./fast.core.models.ierrorextractor)
 
-[IErrorItem](./fast/core/models/ierroritem)
+[IErrorItem](./fast.core.models.ierroritem)
 
-[IerrorQuestion](./fast/core/models/ierrorquestion)
+[IerrorQuestion](./fast.core.models.ierrorquestion)
 
-[ImultiErrorCarrier](./fast/core/models/imultierrorcarrier)
+[ImultiErrorCarrier](./fast.core.models.imultierrorcarrier)
 
-[IRow&lt;T&gt;](./fast/core/models/irow-1)
+[IRow&lt;T&gt;](./fast.core.models.irow-1)
 
-[Irowset&lt;T&gt;](./fast/core/models/irowset-1)
+[Irowset&lt;T&gt;](./fast.core.models.irowset-1)
 
-[IserviceResponse](./fast/core/models/iserviceresponse)
+[IserviceResponse](./fast.core.models.iserviceresponse)
 
-[rowResponse&lt;T&gt;](./fast/core/models/rowresponse-1)
+[rowResponse&lt;T&gt;](./fast.core.models.rowresponse-1)
 
-[rowsResponse&lt;T&gt;](./fast/core/models/rowsresponse-1)
+[rowsResponse&lt;T&gt;](./fast.core.models.rowsresponse-1)
 
-[serviceResponse](./fast/core/models/serviceresponse)
+[serviceResponse](./fast.core.models.serviceresponse)
 
 ## FAST.Core.Models.Core
 
-[IconsumerNormalization](./fast/core/models/core/iconsumernormalization)
+[IconsumerNormalization](./fast.core.models.core.iconsumernormalization)
 
-[IproducerNormalization](./fast/core/models/core/iproducernormalization)
+[IproducerNormalization](./fast.core.models.core.iproducernormalization)
 
 ## FAST.Data
 
-[dataMappingDefaultProcessor](./fast/data/datamappingdefaultprocessor)
+[dataMappingDefaultProcessor](./fast.data.datamappingdefaultprocessor)
 
-[dataMappingDirection](./fast/data/datamappingdirection)
+[dataMappingDirection](./fast.data.datamappingdirection)
 
-[dataMappingHelper](./fast/data/datamappinghelper)
+[dataMappingHelper](./fast.data.datamappinghelper)
 
-[dataMappingOptions](./fast/data/datamappingoptions)
+[dataMappingOptions](./fast.data.datamappingoptions)
 
-[dataMappingProcessorAbstract](./fast/data/datamappingprocessorabstract)
+[dataMappingProcessorAbstract](./fast.data.datamappingprocessorabstract)
 
-[filterItem](./fast/data/filteritem)
+[filterItem](./fast.data.filteritem)
 
-[filterSyntaxForAnsiSQL](./fast/data/filtersyntaxforansisql)
+[filterSyntaxForAnsiSQL](./fast.data.filtersyntaxforansisql)
 
-[filterSyntaxMethods](./fast/data/filtersyntaxmethods)
+[filterSyntaxMethods](./fast.data.filtersyntaxmethods)
 
-[filterSyntaxOperators](./fast/data/filtersyntaxoperators)
+[filterSyntaxOperators](./fast.data.filtersyntaxoperators)
 
-[IdataFilterItem](./fast/data/idatafilteritem)
+[IdataFilterItem](./fast.data.idatafilteritem)
 
-[IdataMappingAddOnsCollection](./fast/data/idatamappingaddonscollection)
+[IdataMappingAddOnsCollection](./fast.data.idatamappingaddonscollection)
 
-[IDataRecord_nullSafeGetterExtentions](./fast/data/idatarecord_nullsafegetterextentions)
+[IDataRecord_nullSafeGetterExtentions](./fast.data.idatarecord_nullsafegetterextentions)
 
-[IfilterProvider&lt;T&gt;](./fast/data/ifilterprovider-1)
+[IfilterProvider&lt;T&gt;](./fast.data.ifilterprovider-1)
 
-[IfilterSyntax](./fast/data/ifiltersyntax)
+[IfilterSyntax](./fast.data.ifiltersyntax)
 
-[IproducerConsumerHub&lt;T&gt;](./fast/data/iproducerconsumerhub-1)
+[IproducerConsumerHub&lt;T&gt;](./fast.data.iproducerconsumerhub-1)
 
-[IsupportDataFiltering](./fast/data/isupportdatafiltering)
+[IsupportDataFiltering](./fast.data.isupportdatafiltering)
 
-[linqFilter&lt;T&gt;](./fast/data/linqfilter-1)
+[linqFilter&lt;T&gt;](./fast.data.linqfilter-1)
 
-[producerConsumerHub&lt;TData&gt;](./fast/data/producerconsumerhub-1)
+[producerConsumerHub&lt;TData&gt;](./fast.data.producerconsumerhub-1)
 
-[rawFilter&lt;T&gt;](./fast/data/rawfilter-1)
+[rawFilter&lt;T&gt;](./fast.data.rawfilter-1)
 
 ## FAST.DB
 
-[adoProviderTypes](./fast/db/adoprovidertypes)
+[adoProviderTypes](./fast.db.adoprovidertypes)
 
 ## FAST.Files
 
-[AccessControlType](./fast/files/accesscontroltype)
+[AccessControlType](./fast.files.accesscontroltype)
 
-[aesCryptography](./fast/files/aescryptography)
+[aesCryptography](./fast.files.aescryptography)
 
-[contentHelper](./fast/files/contenthelper)
+[contentHelper](./fast.files.contenthelper)
 
-[fileHelpers](./fast/files/filehelpers)
+[fileHelpers](./fast.files.filehelpers)
 
-[fileMime](./fast/files/filemime)
+[fileMime](./fast.files.filemime)
 
-[fileSizeFormatProvider](./fast/files/filesizeformatprovider)
+[fileSizeFormatProvider](./fast.files.filesizeformatprovider)
 
-[FileSystemRights](./fast/files/filesystemrights)
+[FileSystemRights](./fast.files.filesystemrights)
 
-[fileTimeStamp](./fast/files/filetimestamp)
+[fileTimeStamp](./fast.files.filetimestamp)
 
-[timeStampSpan](./fast/files/timestampspan)
+[timeStampSpan](./fast.files.timestampspan)
 
-[transportableFileContent](./fast/files/transportablefilecontent)
+[transportableFileContent](./fast.files.transportablefilecontent)
 
 ## FAST.Html
 
-[htmlColorHelper](./fast/html/htmlcolorhelper)
+[htmlColorHelper](./fast.html.htmlcolorhelper)
 
 ## FAST.Logging
 
-[exceptionContainer](./fast/logging/exceptioncontainer)
+[exceptionContainer](./fast.logging.exceptioncontainer)
 
-[fastLogger](./fast/logging/fastlogger)
+[fastLogger](./fast.logging.fastlogger)
 
-[Ilogger](./fast/logging/ilogger)
+[Ilogger](./fast.logging.ilogger)
 
-[IloggerAdapter](./fast/logging/iloggeradapter)
+[IloggerAdapter](./fast.logging.iloggeradapter)
 
-[IloggerInlineNotation](./fast/logging/iloggerinlinenotation)
+[IloggerInlineNotation](./fast.logging.iloggerinlinenotation)
 
-[IloggerInlineNotation2ndLevel](./fast/logging/iloggerinlinenotation2ndlevel)
+[IloggerInlineNotation2ndLevel](./fast.logging.iloggerinlinenotation2ndlevel)
 
-[IloggerInlineNotation3ndLevel](./fast/logging/iloggerinlinenotation3ndlevel)
+[IloggerInlineNotation3ndLevel](./fast.logging.iloggerinlinenotation3ndlevel)
 
-[IsupportLogging](./fast/logging/isupportlogging)
+[IsupportLogging](./fast.logging.isupportlogging)
 
-[levels](./fast/logging/levels)
+[levels](./fast.logging.levels)
 
-[logger](./fast/logging/logger)
+[logger](./fast.logging.logger)
 
-[loggerConfigurableParametersBase](./fast/logging/loggerconfigurableparametersbase)
+[loggerConfigurableParametersBase](./fast.logging.loggerconfigurableparametersbase)
 
-[loggerConfiguration](./fast/logging/loggerconfiguration)
+[loggerConfiguration](./fast.logging.loggerconfiguration)
 
-[loggerEngines](./fast/logging/loggerengines)
+[loggerEngines](./fast.logging.loggerengines)
 
-[loggerInLineNotation](./fast/logging/loggerinlinenotation)
+[loggerInLineNotation](./fast.logging.loggerinlinenotation)
 
-[loggerToFile](./fast/logging/loggertofile)
+[loggerToFile](./fast.logging.loggertofile)
 
-[logHelper](./fast/logging/loghelper)
+[logHelper](./fast.logging.loghelper)
 
-[resultsTextLog](./fast/logging/resultstextlog)
+[resultsTextLog](./fast.logging.resultstextlog)
 
 ## FAST.Printing
 
-[escapeSequenceMapper](./fast/printing/escapesequencemapper)
+[escapeSequenceMapper](./fast.printing.escapesequencemapper)
 
-[IPrinter](./fast/printing/iprinter)
+[IPrinter](./fast.printing.iprinter)
 
-[rawPrinterHelper](./fast/printing/rawprinterhelper)
+[rawPrinterHelper](./fast.printing.rawprinterhelper)
 
 ## FAST.Services.API
 
-[apiConstants](./fast/services/api/apiconstants)
+[apiConstants](./fast.services.api.apiconstants)
 
 ## FAST.Services.Models
 
-[contentModel](./fast/services/models/contentmodel)
+[contentModel](./fast.services.models.contentmodel)
 
-[contentModelTypes](./fast/services/models/contentmodeltypes)
+[contentModelTypes](./fast.services.models.contentmodeltypes)
 
 ## FAST.Strings
 
-[converters](./fast/strings/converters)
+[converters](./fast.strings.converters)
 
-[infoStringHelper](./fast/strings/infostringhelper)
+[infoStringHelper](./fast.strings.infostringhelper)
 
-[regexValues](./fast/strings/regexvalues)
+[regexValues](./fast.strings.regexvalues)
 
-[rotXEncryption](./fast/strings/rotxencryption)
+[rotXEncryption](./fast.strings.rotxencryption)
 
-[scriptParsers](./fast/strings/scriptparsers)
+[scriptParsers](./fast.strings.scriptparsers)
 
-[stringCipher](./fast/strings/stringcipher)
+[stringCipher](./fast.strings.stringcipher)
 
-[stringCompression](./fast/strings/stringcompression)
+[stringCompression](./fast.strings.stringcompression)
 
-[stringParsingHelper](./fast/strings/stringparsinghelper)
+[stringParsingHelper](./fast.strings.stringparsinghelper)
 
-[stringReplacer](./fast/strings/stringreplacer)
+[stringReplacer](./fast.strings.stringreplacer)
 
-[stringsHelper](./fast/strings/stringshelper)
+[stringsHelper](./fast.strings.stringshelper)
 
-[stringsHelperRegex](./fast/strings/stringshelperregex)
+[stringsHelperRegex](./fast.strings.stringshelperregex)
 
-[stringsList](./fast/strings/stringslist)
+[stringsList](./fast.strings.stringslist)
 
-[stringsPair](./fast/strings/stringspair)
+[stringsPair](./fast.strings.stringspair)
 
-[stringValue](./fast/strings/stringvalue)
+[stringValue](./fast.strings.stringvalue)
 
-[tokenizer](./fast/strings/tokenizer)
+[tokenizer](./fast.strings.tokenizer)
 
-[validationHelper](./fast/strings/validationhelper)
+[validationHelper](./fast.strings.validationhelper)
 
-[variablesAndAttributes](./fast/strings/variablesandattributes)
+[variablesAndAttributes](./fast.strings.variablesandattributes)
 
 ## FAST.Tools
 
-[dotNetVersionHelper](./fast/tools/dotnetversionhelper)
+[dotNetVersionHelper](./fast.tools.dotnetversionhelper)
 
-[markdown](./fast/tools/markdown)
+[markdown](./fast.tools.markdown)
 
-[markdownHelper](./fast/tools/markdownhelper)
+[markdownHelper](./fast.tools.markdownhelper)
 
-[markdownOptions](./fast/tools/markdownoptions)
+[markdownOptions](./fast.tools.markdownoptions)
 
 ## FAST.Types
 
-[anyType&lt;T&gt;](./fast/types/anytype-1)
+[anyType&lt;T&gt;](./fast.types.anytype-1)
 
-[countType](./fast/types/counttype)
+[countType](./fast.types.counttype)
 
-[dateRange](./fast/types/daterange)
+[dateRange](./fast.types.daterange)
 
-[datesHelper](./fast/types/dateshelper)
+[datesHelper](./fast.types.dateshelper)
 
-[DictionaryList&lt;T&gt;](./fast/types/dictionarylist-1)
+[DictionaryList&lt;T&gt;](./fast.types.dictionarylist-1)
 
-[dynamicObject](./fast/types/dynamicobject)
+[dynamicObject](./fast.types.dynamicobject)
 
-[Matrix&lt;T&gt;](./fast/types/matrix-1)
+[Matrix&lt;T&gt;](./fast.types.matrix-1)
 
-[naturalTimeFormatProvider](./fast/types/naturaltimeformatprovider)
+[naturalTimeFormatProvider](./fast.types.naturaltimeformatprovider)
 
-[persianDateTime](./fast/types/persiandatetime)
+[persianDateTime](./fast.types.persiandatetime)
 
-[persianDateTimeFormat](./fast/types/persiandatetimeformat)
+[persianDateTimeFormat](./fast.types.persiandatetimeformat)
 
-[persianDateTimeMode](./fast/types/persiandatetimemode)
+[persianDateTimeMode](./fast.types.persiandatetimemode)
 
-[rfc2822DateTime](./fast/types/rfc2822datetime)
+[rfc2822DateTime](./fast.types.rfc2822datetime)
 
-[typeConverter](./fast/types/typeconverter)
+[typeConverter](./fast.types.typeconverter)

@@ -1,0 +1,1 @@
+Namespace **FAST.Files** offeres reusable code for many file operations and convertions. Is used to reuse the same code for common tasks in an organization, a set of programs or a signe application.

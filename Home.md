@@ -7,16 +7,30 @@ FAST SDK - It is the organization's unified software development toolkit. It pro
 
 Multiple project (currently only the FAST.MinimalSDK is available) are enritching the following Namespaces 
 
-| FAST Concepts        |                                  | Collection of reusable code | The FAST Core         |
+**The Core:**
+
+| The FAST Core        |                                  | Collection of reusable code |                       |
 | :------------------- | -------------------------------- | --------------------------- | :-------------------- |
-| [FAST.Authentication](./ns_fast.authentication)  | Authentication for applications  | FAST.Arithmetic             | FAST.Core             |
-| [FAST.Config](./ns_fast.config)          | Confiuration managment patterns  | FAST.Files                  | FAST.Core.FileSystem  |
-| [FAST.DB](./ns_fast.db)                  | Database access                  | FAST.Html                   | FAST.Core.Interfaces  |
-| [FAST.Data](./ns_fast.data)              | Data manipulation & patterns     | FAST.Printing               | FAST.Core.Models      |
-| [FAST.Logging](./ns_fast.logging)        | Loggin engine                    | FAST.Strings                | FAST.Core.Models.Core |
-| [FAST.Services.API](./ns_fast.api)       |                                  | FAST.Types                  |                       |
-| [FAST.Services.Models](./ns_fast.models) |                                  | FAST.Tools                  |                       |
-|                      |                                  |                             |                       |
+| [FAST.Core](./ns_fast.core)            | The Core FAST object and helpers | [FAST.Core.FileSystem](./ns_fast.core.filesystem)        | Filesystem specific object |
+| [FAST.Core.Interfaces](./ns_fast.core.interfaces) | Interfaces used by all FAST      | [FAST.Core.Models](./ns_fast.core.models)            | Models for standarization of common tasks |
+|                      |                                  | [FAST.Core.Models.Core](./ns_fast.models.core)       | Models for standarization of common tasks | 
+
+
+**More namespaces:**
+
+
+| FAST Concepts        |                                  | Collection of reusable code |                       |
+| :------------------- | :------------------------------- | :-------------------------- | :-------------------- |
+| [FAST.Authentication](./ns_fast.authentication) | Authentication for applications| [FAST.Arithmetic](./ns_fast.)  | Helpers for Arithmetic operations |
+| [FAST.Config](./ns_fast.config)          | Configuration managment patterns | [FAST.Files](./ns_fast.files)       | Helpers for file tasks |
+| [FAST.DB](./ns_fast.db)                  | Database access                  | [FAST.Html](./ns_fast.html)         | Helprs for HTML topic |
+| [FAST.Data](./ns_fast.data)              | Data manipulation & patterns     | [FAST.Printing](./ns_fast.printing) | Helpers for printing solutions  |
+| [FAST.Logging](./ns_fast.logging)        | Loggin engine                    | [FAST.Strings](./ns_fast.strings)   | String Helpers and Parsers |
+| [FAST.Services.API](./ns_fast.api)       | FAST Services API                | [FAST.Types](./ns_fast.types)       | Types used by FAST and helpers  |
+| [FAST.Services.Models](./ns_fast.models) | FAST Services Models used by the API| [FAST.Tools](./ns_fast.tools)    | Collection of usefull tools |
+
+
+
 
 * [Technical Documentation](./index)
 

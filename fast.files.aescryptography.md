@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -89,4 +89,4 @@ public Byte[] decrypt(Byte[] data)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

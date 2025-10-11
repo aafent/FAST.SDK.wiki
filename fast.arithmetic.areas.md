@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -6,7 +6,7 @@
 
 Namespace: FAST.Arithmetic
 
-```cs
+```csharp
 public static class areas
 ```
 
@@ -108,4 +108,4 @@ public static double areaByCoordinates(geoCoordinate[] coords)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

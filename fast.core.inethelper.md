@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -100,6 +100,8 @@ Optional, the http client to use
 String with the http content or null
 
 ### **findAllIPs()**
+
+Find all IPs of the local machine
 
 ```csharp
 public static List<IPAddress> findAllIPs()
@@ -429,4 +431,4 @@ MemoryStream,if succeed, null if an error when the exceptions are hidden
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

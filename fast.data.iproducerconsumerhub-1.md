@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -58,4 +58,4 @@ Task produceAsync(T data)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

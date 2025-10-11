@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -213,4 +213,4 @@ The newly created static field.
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

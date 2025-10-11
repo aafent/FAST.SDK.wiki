@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -260,4 +260,4 @@ public static loggerInLineNotation warning(string message, string source, string
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

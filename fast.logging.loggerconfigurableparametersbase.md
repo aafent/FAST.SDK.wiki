@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -69,4 +69,4 @@ public loggerConfigurableParametersBase()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

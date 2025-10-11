@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # listTypes
 
 Namespace: FAST.Core
+
+Defines the type of list: include or exclude.
 
 ```csharp
 public enum listTypes
@@ -17,9 +19,9 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/system.icom
 
 | Name | Value | Description |
 | --- | --: | --- |
-| include | 0 |  |
-| exclude | 1 |  |
+| include | 0 | Include type list. |
+| exclude | 1 | Exclude type list. |
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

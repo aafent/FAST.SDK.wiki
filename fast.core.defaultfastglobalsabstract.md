@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -112,4 +112,4 @@ public abstract string filePath(Enum file, Enum version)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

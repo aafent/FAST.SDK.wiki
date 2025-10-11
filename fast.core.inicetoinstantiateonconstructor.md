@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -14,4 +14,4 @@ public interface IniceToInstantiateOnConstructor
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

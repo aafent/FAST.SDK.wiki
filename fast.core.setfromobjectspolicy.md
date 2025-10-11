@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -19,17 +19,23 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **ignoreNulls**
 
+If true, null values will be ignored when setting values from objects.
+
 ```csharp
 public bool ignoreNulls;
 ```
 
 ### **ignoreEmptyStrings**
 
+If true, empty strings will be ignored when setting values from objects.
+
 ```csharp
 public bool ignoreEmptyStrings;
 ```
 
 ### **ignoreZeroNumerics**
+
+If true, zero numeric values will be ignored when setting values from objects.
 
 ```csharp
 public bool ignoreZeroNumerics;
@@ -38,6 +44,8 @@ public bool ignoreZeroNumerics;
 ## Properties
 
 ### **dbData**
+
+Creates a new instance of setFromObjectsPolicy with default settings.
 
 ```csharp
 public static setFromObjectsPolicy dbData { get; }
@@ -57,4 +65,4 @@ public setFromObjectsPolicy()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

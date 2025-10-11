@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -374,4 +374,4 @@ ulong ToUInt64(IFormatProvider provider)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

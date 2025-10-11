@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -76,6 +76,8 @@ public variablesValue(variablesAndAttributes varAndAttr)
 
 ### **getByte(String)**
 
+Get a Byte value
+
 ```csharp
 public byte getByte(string variable)
 ```
@@ -88,7 +90,13 @@ public byte getByte(string variable)
 
 [Byte](https://docs.microsoft.com/en-us/dotnet/api/system.byte)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getInt16(String)**
+
+Get an Int16 value
 
 ```csharp
 public short getInt16(string variable)
@@ -102,7 +110,13 @@ public short getInt16(string variable)
 
 [Int16](https://docs.microsoft.com/en-us/dotnet/api/system.int16)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getInt(String)**
+
+Get an Int32 value
 
 ```csharp
 public int getInt(string variable)
@@ -116,7 +130,13 @@ public int getInt(string variable)
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getLong(String)**
+
+Get an Int64 value
 
 ```csharp
 public long getLong(string variable)
@@ -130,7 +150,13 @@ public long getLong(string variable)
 
 [Int64](https://docs.microsoft.com/en-us/dotnet/api/system.int64)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getDecimal(String)**
+
+Get a Decimal value
 
 ```csharp
 public decimal getDecimal(string variable)
@@ -144,7 +170,13 @@ public decimal getDecimal(string variable)
 
 [Decimal](https://docs.microsoft.com/en-us/dotnet/api/system.decimal)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getDouble(String)**
+
+Get a Double value
 
 ```csharp
 public double getDouble(string variable)
@@ -158,7 +190,13 @@ public double getDouble(string variable)
 
 [Double](https://docs.microsoft.com/en-us/dotnet/api/system.double)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getString(String)**
+
+Get a string value
 
 ```csharp
 public string getString(string variable)
@@ -173,6 +211,8 @@ public string getString(string variable)
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **getDateTime(String, DateTimeKind)**
+
+Get a DateTime value
 
 ```csharp
 public Nullable<DateTime> getDateTime(string variable, DateTimeKind kind)
@@ -190,6 +230,8 @@ public Nullable<DateTime> getDateTime(string variable, DateTimeKind kind)
 
 ### **getBoolean(String)**
 
+Get a Boolean value
+
 ```csharp
 public bool getBoolean(string variable)
 ```
@@ -202,7 +244,13 @@ public bool getBoolean(string variable)
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getAsObject(Type, String, Boolean)**
+
+Get a variable as object
 
 ```csharp
 public object getAsObject(Type type, string variable, bool nullable)
@@ -222,6 +270,8 @@ public object getAsObject(Type type, string variable, bool nullable)
 
 ### **set(DbParameterCollection, Boolean)**
 
+Set values from a DbParameterCollection
+
 ```csharp
 public void set(DbParameterCollection parameters, bool setBySourceColumn)
 ```
@@ -234,6 +284,8 @@ public void set(DbParameterCollection parameters, bool setBySourceColumn)
 
 ### **set(DbParameter, Boolean)**
 
+Set value from a DbParameter
+
 ```csharp
 public void set(DbParameter parameter, bool setBySourceColumn)
 ```
@@ -244,7 +296,13 @@ public void set(DbParameter parameter, bool setBySourceColumn)
 
 `setBySourceColumn` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **set(IDataRecord, Func&lt;String, Boolean&gt;)**
+
+Set values from a IDataRecord
 
 ```csharp
 public void set(IDataRecord source, Func<string, bool> fieldSelection)
@@ -258,6 +316,8 @@ public void set(IDataRecord source, Func<string, bool> fieldSelection)
 
 ### **setNull(String)**
 
+Set a variable to null
+
 ```csharp
 public void setNull(string variable)
 ```
@@ -267,6 +327,8 @@ public void setNull(string variable)
 `variable` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **set(String, String)**
+
+Set a string value
 
 ```csharp
 public void set(string variable, string value)
@@ -280,6 +342,8 @@ public void set(string variable, string value)
 
 ### **set(String, DateTime)**
 
+Set a DateTime value
+
 ```csharp
 public void set(string variable, DateTime value)
 ```
@@ -291,6 +355,8 @@ public void set(string variable, DateTime value)
 `value` [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
 
 ### **set(String, Boolean)**
+
+Set a Boolean value
 
 ```csharp
 public void set(string variable, bool value)
@@ -304,6 +370,8 @@ public void set(string variable, bool value)
 
 ### **set(String, Decimal)**
 
+Set a Decimal value
+
 ```csharp
 public void set(string variable, decimal value)
 ```
@@ -315,6 +383,8 @@ public void set(string variable, decimal value)
 `value` [Decimal](https://docs.microsoft.com/en-us/dotnet/api/system.decimal)<br>
 
 ### **set(String, Nullable&lt;Decimal&gt;)**
+
+Set a nullable Decimal value
 
 ```csharp
 public void set(string variable, Nullable<decimal> value)
@@ -328,6 +398,8 @@ public void set(string variable, Nullable<decimal> value)
 
 ### **set(String, Int32)**
 
+Set an Int32 value
+
 ```csharp
 public void set(string variable, int value)
 ```
@@ -339,6 +411,8 @@ public void set(string variable, int value)
 `value` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **set(String, Int64)**
+
+Set an Int64 value
 
 ```csharp
 public void set(string variable, long value)
@@ -352,6 +426,8 @@ public void set(string variable, long value)
 
 ### **set(String, Int16)**
 
+Set a nullable Int32 value
+
 ```csharp
 public void set(string variable, short value)
 ```
@@ -363,6 +439,8 @@ public void set(string variable, short value)
 `value` [Int16](https://docs.microsoft.com/en-us/dotnet/api/system.int16)<br>
 
 ### **set(String, Nullable&lt;Double&gt;)**
+
+Set a nullable Int16 value
 
 ```csharp
 public void set(string variable, Nullable<double> value)
@@ -376,6 +454,8 @@ public void set(string variable, Nullable<double> value)
 
 ### **set(String, Double)**
 
+Set a Double value
+
 ```csharp
 public void set(string variable, double value)
 ```
@@ -388,6 +468,8 @@ public void set(string variable, double value)
 
 ### **setAny(String, Object)**
 
+Set a nullable Double value
+
 ```csharp
 public void setAny(string variable, object value)
 ```
@@ -397,6 +479,10 @@ public void setAny(string variable, object value)
 `variable` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 `value` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
 
 ### **setAnyOnce(String, Object)**
 
@@ -451,4 +537,4 @@ Boolean, true if the name is a variable
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -54,4 +54,4 @@ void bind(Ilogger logger)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

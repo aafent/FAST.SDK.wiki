@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -104,4 +104,4 @@ public filterItem to<F>(filterItem filters, filterSyntaxOperators operator, Expr
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

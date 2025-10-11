@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # objectCache
 
 Namespace: FAST.Core
+
+Object Cache helper class
 
 ```csharp
 public class objectCache
@@ -141,4 +143,4 @@ T<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

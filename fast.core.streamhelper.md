@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -68,7 +68,7 @@ If `stream` is
 ### **streamFromString(String)**
 
 Converts a string to a steam.
- use always with a using statment eg: using(var stream = streamHelper.streamFromString("xxxx") ){}
+ use always with a using statement eg: using(var stream = streamHelper.streamFromString("xxxx") ){}
 
 ```csharp
 public static Stream streamFromString(string input)
@@ -200,4 +200,4 @@ True:reset the position of the input and output position to 0, False:do not, def
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

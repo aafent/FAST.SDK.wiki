@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -223,4 +223,4 @@ string getGuid()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

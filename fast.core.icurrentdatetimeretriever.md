@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -40,4 +40,4 @@ public abstract DateTime today { get; }
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

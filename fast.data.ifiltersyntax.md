@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -152,4 +152,4 @@ Tuple<string, string, string> methodToOperator(filterSyntaxMethods method)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

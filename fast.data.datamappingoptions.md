@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -92,4 +92,4 @@ The delegate, string is the arguments to the mehtods, object is the input value 
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

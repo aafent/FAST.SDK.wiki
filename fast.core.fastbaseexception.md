@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -146,6 +146,8 @@ The inner exception
 
 ### **fastBaseException(String, IerrorCarrier)**
 
+Initializes a new instance of the fastBaseException class with a specified
+
 ```csharp
 public fastBaseException(string message, IerrorCarrier errors)
 ```
@@ -158,6 +160,8 @@ public fastBaseException(string message, IerrorCarrier errors)
 
 ### **fastBaseException(IerrorCarrier)**
 
+Initializes a new instance of the fastBaseException class with a specified
+
 ```csharp
 public fastBaseException(IerrorCarrier errors)
 ```
@@ -168,4 +172,4 @@ public fastBaseException(IerrorCarrier errors)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

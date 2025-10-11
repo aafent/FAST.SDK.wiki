@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -56,4 +56,4 @@ public elementaryErrorContainer()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

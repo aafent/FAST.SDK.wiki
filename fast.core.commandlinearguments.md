@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # commandLineArguments
 
 Namespace: FAST.Core
+
+Parse command line arguments into key/value pairs.
 
 ```csharp
 public class commandLineArguments
@@ -17,6 +19,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **values**
 
+Key/Value pairs of command line arguments.
+
 ```csharp
 public variablesContainer values;
 ```
@@ -24,6 +28,8 @@ public variablesContainer values;
 ## Properties
 
 ### **commandLineArgumentsList**
+
+List of command line arguments.
 
 ```csharp
 public List<string> commandLineArgumentsList { get; }
@@ -37,6 +43,8 @@ public List<string> commandLineArgumentsList { get; }
 
 ### **commandLineArguments(String[], Boolean)**
 
+Parse command line arguments into key/value pairs.
+
 ```csharp
 public commandLineArguments(String[] args, bool bypassArgument0)
 ```
@@ -49,4 +57,4 @@ public commandLineArguments(String[] args, bool bypassArgument0)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

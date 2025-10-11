@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -26,4 +26,4 @@ void copyErrorsTo(IerrorCarrier obj)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

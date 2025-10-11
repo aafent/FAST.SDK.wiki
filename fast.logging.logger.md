@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -255,4 +255,4 @@ public void fatal(Exception carryingException, string source, string extra)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

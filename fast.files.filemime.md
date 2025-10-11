@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -75,4 +75,4 @@ True if found a MIME
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

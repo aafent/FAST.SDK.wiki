@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # typeHelper
 
 Namespace: FAST.Core
+
+Helper class for type operations
 
 ```csharp
 public static class typeHelper
@@ -173,4 +175,4 @@ Type, the type of the input
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

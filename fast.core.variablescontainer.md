@@ -1,10 +1,14 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # variablesContainer
 
 Namespace: FAST.Core
+
+A container for named variables. 
+ This class implements IvariablesContainer and InamedVariablesContainer
+ It is one of the most used classes in FAST
 
 ```csharp
 public class variablesContainer : IvariablesContainer, InamedVariablesContainer
@@ -18,6 +22,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **variables**
 
+The internal list of variables
+
 ```csharp
 public List<stringsPair> variables;
 ```
@@ -25,6 +31,8 @@ public List<stringsPair> variables;
 ## Properties
 
 ### **wasQuotableType**
+
+Indicates if the last set variable was of a quotable type (string, datetime)
 
 ```csharp
 public bool wasQuotableType { get; set; }
@@ -38,11 +46,15 @@ public bool wasQuotableType { get; set; }
 
 ### **variablesContainer()**
 
+Constructor without arguments
+
 ```csharp
 public variablesContainer()
 ```
 
 ### **variablesContainer(variablesContainer)**
+
+Construct by copying variables from another container
 
 ```csharp
 public variablesContainer(variablesContainer copyFrom)
@@ -81,17 +93,23 @@ Enumerable key value pair of strings
 
 ### **reset()**
 
+Reset the container by removing all variables
+
 ```csharp
 public void reset()
 ```
 
 ### **clearVariables()**
 
+Clear all variable values
+
 ```csharp
 public void clearVariables()
 ```
 
 ### **set(DbParameterCollection, Boolean)**
+
+Set multiple parameters from a DbParameterCollection
 
 ```csharp
 public void set(DbParameterCollection parameters, bool setBySourceColumn)
@@ -105,6 +123,8 @@ public void set(DbParameterCollection parameters, bool setBySourceColumn)
 
 ### **set(DbParameter, Boolean)**
 
+Set a single parameter from a DbParameter
+
 ```csharp
 public void set(DbParameter parameter, bool setBySourceColumn)
 ```
@@ -115,7 +135,13 @@ public void set(DbParameter parameter, bool setBySourceColumn)
 
 `setBySourceColumn` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **set(IDataRecord, Func&lt;String, Boolean&gt;)**
+
+Set multiple variables from a data record
 
 ```csharp
 public void set(IDataRecord source, Func<string, bool> fieldSelection)
@@ -129,6 +155,8 @@ public void set(IDataRecord source, Func<string, bool> fieldSelection)
 
 ### **setNull(String)**
 
+Set a variable to null
+
 ```csharp
 public void setNull(string variable)
 ```
@@ -138,6 +166,8 @@ public void setNull(string variable)
 `variable` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **set(String, String)**
+
+Set a variable to a string value
 
 ```csharp
 public void set(string variable, string value)
@@ -151,6 +181,8 @@ public void set(string variable, string value)
 
 ### **set(String, DateTime)**
 
+Set a variable to a DateTime value
+
 ```csharp
 public void set(string variable, DateTime value)
 ```
@@ -162,6 +194,8 @@ public void set(string variable, DateTime value)
 `value` [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
 
 ### **set(String, Boolean)**
+
+Set a variable to a boolean value
 
 ```csharp
 public void set(string variable, bool value)
@@ -175,6 +209,8 @@ public void set(string variable, bool value)
 
 ### **set(String, Decimal)**
 
+Set a variable to a byte value
+
 ```csharp
 public void set(string variable, decimal value)
 ```
@@ -186,6 +222,8 @@ public void set(string variable, decimal value)
 `value` [Decimal](https://docs.microsoft.com/en-us/dotnet/api/system.decimal)<br>
 
 ### **set(String, Nullable&lt;Decimal&gt;)**
+
+Set a variable to a nullable decimal value
 
 ```csharp
 public void set(string variable, Nullable<decimal> value)
@@ -199,6 +237,8 @@ public void set(string variable, Nullable<decimal> value)
 
 ### **set(String, Int32)**
 
+Set a variable to an int value
+
 ```csharp
 public void set(string variable, int value)
 ```
@@ -210,6 +250,8 @@ public void set(string variable, int value)
 `value` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **set(String, Int64)**
+
+Set a variable to a long value
 
 ```csharp
 public void set(string variable, long value)
@@ -223,6 +265,8 @@ public void set(string variable, long value)
 
 ### **set(String, Int16)**
 
+Set a variable to a nullable int value
+
 ```csharp
 public void set(string variable, short value)
 ```
@@ -234,6 +278,8 @@ public void set(string variable, short value)
 `value` [Int16](https://docs.microsoft.com/en-us/dotnet/api/system.int16)<br>
 
 ### **set(String, Nullable&lt;Double&gt;)**
+
+Set a variable to a nullable int value
 
 ```csharp
 public void set(string variable, Nullable<double> value)
@@ -247,6 +293,8 @@ public void set(string variable, Nullable<double> value)
 
 ### **set(String, Double)**
 
+Set a variable to a double value
+
 ```csharp
 public void set(string variable, double value)
 ```
@@ -259,6 +307,8 @@ public void set(string variable, double value)
 
 ### **setAny(String, Object)**
 
+Set a variable to a byte value
+
 ```csharp
 public void setAny(string variable, object value)
 ```
@@ -268,6 +318,10 @@ public void setAny(string variable, object value)
 `variable` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 `value` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
 
 ### **setAnyOnce(String, Object)**
 
@@ -388,6 +442,8 @@ public double getDouble(string variable)
 
 ### **getString(String)**
 
+Get a variable as a string
+
 ```csharp
 public string getString(string variable)
 ```
@@ -401,6 +457,8 @@ public string getString(string variable)
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **getDateTime(String, DateTimeKind)**
+
+Get a variable as a nullable DateTime
 
 ```csharp
 public Nullable<DateTime> getDateTime(string variable, DateTimeKind kind)
@@ -418,6 +476,8 @@ public Nullable<DateTime> getDateTime(string variable, DateTimeKind kind)
 
 ### **getBoolean(String)**
 
+Get a variable as a boolean
+
 ```csharp
 public bool getBoolean(string variable)
 ```
@@ -430,7 +490,13 @@ public bool getBoolean(string variable)
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **getAsObject(Type, String, Boolean)**
+
+Get a variable as an object of the specified type
 
 ```csharp
 public object getAsObject(Type type, string variable, bool nullable)
@@ -448,7 +514,13 @@ public object getAsObject(Type type, string variable, bool nullable)
 
 [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
 
+#### Exceptions
+
+[Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
+
 ### **hasAnyVariable(String)**
+
+Check if the input string contains any variable pattern {varname}
 
 ```csharp
 public bool hasAnyVariable(string stringToTest)
@@ -463,6 +535,8 @@ public bool hasAnyVariable(string stringToTest)
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **isVariable(String)**
+
+Check if the input string is a variable name
 
 ```csharp
 public bool isVariable(string variable)
@@ -504,6 +578,8 @@ Source named variables container
 
 ### **stringsPairList()**
 
+Get the internal list of string pairs
+
 ```csharp
 public List<stringsPair> stringsPairList()
 ```
@@ -513,6 +589,8 @@ public List<stringsPair> stringsPairList()
 [List&lt;stringsPair&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
 
 ### **keyList(String, String)**
+
+Get a list of keys from a variable that contains a delimited list of keys
 
 ```csharp
 public List<string> keyList(string keyListVariableName, string delimiter)
@@ -529,6 +607,8 @@ public List<string> keyList(string keyListVariableName, string delimiter)
 [List&lt;String&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
 
 ### **toJson()**
+
+Convert the variables container to a json object
 
 ```csharp
 public json toJson()
@@ -553,4 +633,4 @@ String array with the names
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

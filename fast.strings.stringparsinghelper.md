@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -599,4 +599,4 @@ String array, one line per item
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

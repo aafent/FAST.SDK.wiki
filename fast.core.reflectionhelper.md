@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # reflectionHelper
 
 Namespace: FAST.Core
+
+Reflection Helper
 
 ```csharp
 public class reflectionHelper
@@ -16,6 +18,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 ## Properties
 
 ### **simpleTypes**
+
+A collection with the simple types
 
 ```csharp
 public static List<Type> simpleTypes { get; }
@@ -37,6 +41,8 @@ public reflectionHelper()
 
 ### **getPublicProperties(Type)**
 
+Get all public properties of a type
+
 ```csharp
 public static PropertyInfo[] getPublicProperties(Type type)
 ```
@@ -44,12 +50,16 @@ public static PropertyInfo[] getPublicProperties(Type type)
 #### Parameters
 
 `type` [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
+The type
 
 #### Returns
 
 [PropertyInfo[]](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.propertyinfo)<br>
+Array of properties
 
 ### **getProperties(Type, propertiesChangeability, BindingFlags)**
+
+Get properties of a type
 
 ```csharp
 public static PropertyInfo[] getProperties(Type type, propertiesChangeability changeability, BindingFlags bindingFlags)
@@ -67,7 +77,13 @@ public static PropertyInfo[] getProperties(Type type, propertiesChangeability ch
 
 [PropertyInfo[]](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.propertyinfo)<br>
 
+#### Exceptions
+
+[NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/system.notimplementedexception)<br>
+
 ### **getFieldsAndProperties(Type, propertiesChangeability, BindingFlags)**
+
+Get fields and properties of a type
 
 ```csharp
 public static MemberInfo[] getFieldsAndProperties(Type type, propertiesChangeability changeability, BindingFlags bindingFlags)
@@ -312,6 +328,8 @@ the destination
 
 ### **replaceEmptyStrings&lt;T&gt;(List&lt;T&gt;, String, Boolean)**
 
+Replace empty strings with a given value
+
 ```csharp
 public static void replaceEmptyStrings<T>(List<T> list, string replacement, bool applyTrim)
 ```
@@ -329,6 +347,8 @@ public static void replaceEmptyStrings<T>(List<T> list, string replacement, bool
 `applyTrim` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **replaceEmptyStrings&lt;T&gt;(T, String, Boolean)**
+
+Replace empty strings with a given value
 
 ```csharp
 public static void replaceEmptyStrings<T>(T instanceToReplace, string replacement, bool applyTrim)
@@ -348,6 +368,8 @@ public static void replaceEmptyStrings<T>(T instanceToReplace, string replacemen
 
 ### **replaceString&lt;T&gt;(T, String, String)**
 
+Replace a string with another string in all string properties and fields
+
 ```csharp
 public static void replaceString<T>(T instanceToReplace, string search, string replacement)
 ```
@@ -365,6 +387,8 @@ public static void replaceString<T>(T instanceToReplace, string search, string r
 `replacement` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **replaceString&lt;T&gt;(List&lt;T&gt;, String, String)**
+
+Replace a string with another string in all string properties and fields
 
 ```csharp
 public static void replaceString<T>(List<T> list, string search, string replacement)
@@ -384,6 +408,8 @@ public static void replaceString<T>(List<T> list, string search, string replacem
 
 ### **isSimpleType(Type)**
 
+Check if a type is a simple type
+
 ```csharp
 public static bool isSimpleType(Type type)
 ```
@@ -397,6 +423,8 @@ public static bool isSimpleType(Type type)
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **isCollection(PropertyInfo)**
+
+Check if a property is a collection
 
 ```csharp
 public static bool isCollection(PropertyInfo property)
@@ -412,6 +440,8 @@ public static bool isCollection(PropertyInfo property)
 
 ### **isCollection(FieldInfo)**
 
+Check if a field is a collection
+
 ```csharp
 public static bool isCollection(FieldInfo field)
 ```
@@ -426,6 +456,8 @@ public static bool isCollection(FieldInfo field)
 
 ### **isCollection(Type)**
 
+Check if a type is a collection
+
 ```csharp
 public static bool isCollection(Type type)
 ```
@@ -439,6 +471,8 @@ public static bool isCollection(Type type)
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **isNullable(Type)**
+
+Check if a type is nullable
 
 ```csharp
 public static bool isNullable(Type type)
@@ -596,6 +630,8 @@ The instance of the attribute
 
 ### **getAttributeValue&lt;TAttribute, TValue&gt;(Type, Func&lt;TAttribute, TValue&gt;)**
 
+Get a value from an attribute of a type
+
 ```csharp
 public static TValue getAttributeValue<TAttribute, TValue>(Type type, Func<TAttribute, TValue> valueSelector)
 ```
@@ -618,6 +654,8 @@ TValue<br>
 
 ### **underlyingType(MemberInfo)**
 
+Get the underlying type of a member
+
 ```csharp
 public static Type underlyingType(MemberInfo member)
 ```
@@ -630,7 +668,13 @@ public static Type underlyingType(MemberInfo member)
 
 [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type)<br>
 
+#### Exceptions
+
+[ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentexception)<br>
+
 ### **getTypeName(Type)**
+
+Get the name of a type, if it is nullable then return the underlying type name
 
 ```csharp
 public static string getTypeName(Type type)
@@ -755,6 +799,8 @@ True if it is numeric type
 
 ### **toDataTable(Type)**
 
+Create a datatable from a class
+
 ```csharp
 public static DataTable toDataTable(Type dataClass)
 ```
@@ -808,4 +854,4 @@ Func&lt;FType&gt;<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -17,20 +17,20 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ## Fields
 
-### **traceSeperator**
+### **traceSeparator**
 
-The trace seperator
+The trace separator
 
 ```csharp
-public string traceSeperator;
+public string traceSeparator;
 ```
 
-### **messageSeperator**
+### **messageSeparator**
 
-The messages seperator
+The messages separator
 
 ```csharp
-public string messageSeperator;
+public string messageSeparator;
 ```
 
 ### **errors**
@@ -53,7 +53,7 @@ public int levels;
 
 ### **singleError**
 
-The underlyining error container, as signle Error container
+The underlying error container, as single Error container
 
 ```csharp
 public IerrorCarrier singleError { get; set; }
@@ -65,7 +65,7 @@ public IerrorCarrier singleError { get; set; }
 
 ### **multiError**
 
-The underlyining error container, as multi Error container
+The underlying error container, as multi Error container
 
 ```csharp
 public ImultiErrorCarrier multiError { get; set; }
@@ -101,10 +101,42 @@ public string source { get; set; }
 
 ### **stackTrace**
 
-The stach trace to the error
+The stack trace to the error
 
 ```csharp
 public string stackTrace { get; set; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+### **traceSeperator**
+
+#### Caution
+
+Use traceSeparator instead
+
+---
+
+```csharp
+public string traceSeperator { get; }
+```
+
+#### Property Value
+
+[String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+### **messageSeperator**
+
+#### Caution
+
+Use messageSeparator instead
+
+---
+
+```csharp
+public string messageSeperator { get; }
 ```
 
 #### Property Value
@@ -173,7 +205,7 @@ public errorParser(ImultiErrorCarrier source)
 
 ### **add(Exception)**
 
-Add an exception to the underlyining errors
+Add an exception to the underlying errors
 
 ```csharp
 public errorParser add(Exception ex)
@@ -182,7 +214,7 @@ public errorParser add(Exception ex)
 #### Parameters
 
 `ex` [Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception)<br>
-The exceptiuon to add
+The exception to add
 
 #### Returns
 
@@ -191,7 +223,7 @@ Self
 
 ### **add(String)**
 
-Add an error message to the underlyining errors
+Add an error message to the underlying errors
 
 ```csharp
 public errorParser add(string message)
@@ -209,7 +241,7 @@ Self
 
 ### **add(IerrorCarrier)**
 
-Add multi error carrier to the underlyining errors
+Add multi error carrier to the underlying errors
 
 ```csharp
 public errorParser add(IerrorCarrier source)
@@ -226,7 +258,7 @@ Self
 
 ### **add(ImultiErrorCarrier)**
 
-Add signle error carrier to the underlyining errors
+Add single error carrier to the underlying errors
 
 ```csharp
 public errorParser add(ImultiErrorCarrier source)
@@ -272,7 +304,7 @@ Self
 
 ### **ToString()**
 
-Convert to a signle error message
+Convert to a single error message
 
 ```csharp
 public string ToString()
@@ -284,7 +316,7 @@ public string ToString()
 
 ### **hasError(IerrorCarrier)**
 
-Check if there is an error in an signle error carrier
+Check if there is an error in an single error carrier
 
 ```csharp
 public static bool hasError(IerrorCarrier errorCarrier)
@@ -302,7 +334,7 @@ Boolean, true if has errors
 
 ### **copyTo(IerrorCarrier)**
 
-Copy underlyining errors to another error carrier destinations
+Copy underlying errors to another error carrier destinations
 
 ```csharp
 public void copyTo(IerrorCarrier destination)
@@ -315,7 +347,7 @@ The destination
 
 ### **copyTo(ImultiErrorCarrier)**
 
-Copy underlyining errors to another multi error carrier destination
+Copy underlying errors to another multi error carrier destination
 
 ```csharp
 public void copyTo(ImultiErrorCarrier destination)
@@ -328,7 +360,7 @@ The destination
 
 ### **copy(IerrorCarrier, IerrorCarrier)**
 
-Copy erros from a source to a destination
+Copy errors from a source to a destination
 
 ```csharp
 public static void copy(IerrorCarrier source, IerrorCarrier destination)
@@ -344,7 +376,7 @@ the destination
 
 ### **copy(ImultiErrorCarrier, ImultiErrorCarrier)**
 
-Copy erros from a source to a destination
+Copy errors from a source to a destination
 
 ```csharp
 public static void copy(ImultiErrorCarrier source, ImultiErrorCarrier destination)
@@ -360,7 +392,7 @@ the destination
 
 ### **copy(IerrorCarrier, ImultiErrorCarrier)**
 
-Copy erros from a source to a destination
+Copy errors from a source to a destination
 
 ```csharp
 public static void copy(IerrorCarrier source, ImultiErrorCarrier destination)
@@ -376,7 +408,7 @@ the destination
 
 ### **copy(ImultiErrorCarrier, IerrorCarrier)**
 
-Copy erros from a source to a destination
+Copy errors from a source to a destination
 
 ```csharp
 public static void copy(ImultiErrorCarrier source, IerrorCarrier destination)
@@ -392,7 +424,7 @@ the destination
 
 ### **copy(IerrorExtractor, IerrorCarrier)**
 
-Copy erros from a source to a destination
+Copy errors from a source to a destination
 
 ```csharp
 public static void copy(IerrorExtractor source, IerrorCarrier destination)
@@ -521,4 +553,4 @@ the destination
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

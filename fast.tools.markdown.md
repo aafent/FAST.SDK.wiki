@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -179,4 +179,4 @@ The order in which other subs are called here is
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

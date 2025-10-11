@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -50,4 +50,4 @@ public geoCoordinate(double latitude, double longitude)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

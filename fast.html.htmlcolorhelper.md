@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -179,4 +179,4 @@ public static string colorFormatByByLanguage(string source)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,10 +1,13 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # keyValuePairCollection&lt;KType, VType&gt;
 
 Namespace: FAST.Core
+
+A collection of key-value pairs with fast access by key.
+ Is also an IvariablesContainer for easy integration with other FAST components.
 
 ```csharp
 public class keyValuePairCollection<KType, VType> : IvariablesContainer
@@ -13,8 +16,10 @@ public class keyValuePairCollection<KType, VType> : IvariablesContainer
 #### Type Parameters
 
 `KType`<br>
+Key type
 
 `VType`<br>
+Value type
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [keyValuePairCollection&lt;KType, VType&gt;](./fast.core.keyvaluepaircollection-2)<br>
 Implements [IvariablesContainer](./fast.core.ivariablescontainer)<br>
@@ -36,6 +41,8 @@ VType<br>
 
 ### **keyValuePairCollection(IEnumerable&lt;FastKeyValuePair&lt;KType, VType&gt;&gt;)**
 
+Constructor without arguments
+
 ```csharp
 public keyValuePairCollection(IEnumerable<FastKeyValuePair<KType, VType>> keyValuesPair)
 ```
@@ -46,6 +53,8 @@ public keyValuePairCollection(IEnumerable<FastKeyValuePair<KType, VType>> keyVal
 
 ### **keyValuePairCollection(IEnumerable&lt;Tuple&lt;KType, VType&gt;&gt;)**
 
+Constructor with tuples as arguments
+
 ```csharp
 public keyValuePairCollection(IEnumerable<Tuple<KType, VType>> tuples)
 ```
@@ -55,6 +64,8 @@ public keyValuePairCollection(IEnumerable<Tuple<KType, VType>> tuples)
 `tuples` IEnumerable&lt;Tuple&lt;KType, VType&gt;&gt;<br>
 
 ### **keyValuePairCollection(IEnumerable&lt;stringsPair&gt;)**
+
+Constructor with stringsPair as arguments
 
 ```csharp
 public keyValuePairCollection(IEnumerable<stringsPair> stringPairs)
@@ -67,6 +78,8 @@ public keyValuePairCollection(IEnumerable<stringsPair> stringPairs)
 ## Methods
 
 ### **getValue(KType)**
+
+Get a value by key
 
 ```csharp
 public VType getValue(KType key)
@@ -82,6 +95,8 @@ VType<br>
 
 ### **setValue(KType, VType)**
 
+Set a value by key
+
 ```csharp
 public void setValue(KType key, VType value)
 ```
@@ -94,6 +109,8 @@ public void setValue(KType key, VType value)
 
 ### **setOrAddValue(KType, VType)**
 
+Set a value by key or add the key-value pair if the key does not exist
+
 ```csharp
 public void setOrAddValue(KType key, VType value)
 ```
@@ -105,6 +122,8 @@ public void setOrAddValue(KType key, VType value)
 `value` VType<br>
 
 ### **copyValuesTo&lt;U&gt;(U, String)**
+
+Copy values to an object properties/fields with the same names as keys in the collection
 
 ```csharp
 public void copyValuesTo<U>(U dest, string commaListFieldNamesExceptions)
@@ -120,13 +139,21 @@ public void copyValuesTo<U>(U dest, string commaListFieldNamesExceptions)
 
 `commaListFieldNamesExceptions` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
+#### Exceptions
+
+[NotSupportedException](https://docs.microsoft.com/en-us/dotnet/api/system.notsupportedexception)<br>
+
 ### **clear()**
+
+Clear all key-value pairs
 
 ```csharp
 public void clear()
 ```
 
 ### **toList()**
+
+Get all key-value pairs as List
 
 ```csharp
 public List<FastKeyValuePair<KType, VType>> toList()
@@ -138,6 +165,8 @@ List&lt;FastKeyValuePair&lt;KType, VType&gt;&gt;<br>
 
 ### **toDictionary()**
 
+Create a Dictionary having as key the left value and as value the right value
+
 ```csharp
 public Dictionary<KType, VType> toDictionary()
 ```
@@ -147,6 +176,8 @@ public Dictionary<KType, VType> toDictionary()
 Dictionary&lt;KType, VType&gt;<br>
 
 ### **toStringPairCollection()**
+
+Get all key-value pairs as collection of stringsPair
 
 ```csharp
 public IEnumerable<stringsPair> toStringPairCollection()
@@ -158,6 +189,8 @@ public IEnumerable<stringsPair> toStringPairCollection()
 
 ### **toTuplesCollection()**
 
+Get all key-value pairs as collection of Tuples
+
 ```csharp
 public IEnumerable<Tuple<KType, VType>> toTuplesCollection()
 ```
@@ -167,6 +200,8 @@ public IEnumerable<Tuple<KType, VType>> toTuplesCollection()
 IEnumerable&lt;Tuple&lt;KType, VType&gt;&gt;<br>
 
 ### **getAsObject(Type, String, Boolean)**
+
+Get a variable value as object
 
 ```csharp
 public object getAsObject(Type type, string variable, bool nullable)
@@ -186,6 +221,8 @@ public object getAsObject(Type type, string variable, bool nullable)
 
 ### **isVariable(String)**
 
+Check if a variable exists
+
 ```csharp
 public bool isVariable(string variable)
 ```
@@ -200,6 +237,8 @@ public bool isVariable(string variable)
 
 ### **setAny(String, Object)**
 
+Set a variable value
+
 ```csharp
 public void setAny(string variable, object value)
 ```
@@ -212,4 +251,4 @@ public void setAny(string variable, object value)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

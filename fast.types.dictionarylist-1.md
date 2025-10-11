@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -164,4 +164,4 @@ IEnumerator&lt;T&gt;<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -182,4 +182,4 @@ public static filterItem and(filterItem a1, filterItem a2, filterItem[] arg)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

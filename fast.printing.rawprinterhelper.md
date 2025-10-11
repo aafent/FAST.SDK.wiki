@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -61,4 +61,4 @@ public static bool SendStringToPrinter(string szPrinterName, string docName, str
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

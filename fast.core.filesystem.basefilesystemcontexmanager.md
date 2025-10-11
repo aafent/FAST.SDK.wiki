@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -6,16 +6,24 @@
 
 Namespace: FAST.Core.FileSystem
 
+#### Caution
+
+Use baseFileSystemContextManager instead
+
+---
+
 ```csharp
-public abstract class baseFileSystemContexManager
+public abstract class baseFileSystemContexManager : baseFileSystemContextManager
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [baseFileSystemContexManager](./fast.core.filesystem.basefilesystemcontexmanager)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [baseFileSystemContextManager](./fast.core.filesystem.basefilesystemcontextmanager) → [baseFileSystemContexManager](./fast.core.filesystem.basefilesystemcontexmanager)<br>
+Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [ObsoleteAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.obsoleteattribute)
 
 ## Properties
 
 ### **FS**
+
+Gets the file system manager instance.
 
 ```csharp
 public IfileSystemManager FS { get; }
@@ -27,29 +35,21 @@ public IfileSystemManager FS { get; }
 
 ## Methods
 
-### **contextForLibraries(Boolean)**
-
-```csharp
-public abstract IEnumerable<IfileSystemEntityModel> contextForLibraries(bool getAllLibraries)
-```
-
-#### Parameters
-
-`getAllLibraries` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-
-#### Returns
-
-[IEnumerable&lt;IfileSystemEntityModel&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
-
 ### **contexSearchPattern(String, String, String)**
 
+#### Caution
+
+Use contextSearchPattern() instead
+
+---
+
 ```csharp
-public abstract string contexSearchPattern(string contex, string setOfFiles, string pathToBrowse)
+public abstract string contexSearchPattern(string context, string setOfFiles, string pathToBrowse)
 ```
 
 #### Parameters
 
-`contex` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`context` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 `setOfFiles` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
@@ -61,13 +61,19 @@ public abstract string contexSearchPattern(string contex, string setOfFiles, str
 
 ### **isValidContex(String)**
 
+#### Caution
+
+use isValidContext() instead
+
+---
+
 ```csharp
-public bool isValidContex(string contex)
+public bool isValidContex(string context)
 ```
 
 #### Parameters
 
-`contex` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`context` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -75,13 +81,19 @@ public bool isValidContex(string contex)
 
 ### **contexHomeFolder(String)**
 
+#### Caution
+
+use contextHomeFolder() instead
+
+---
+
 ```csharp
-public string contexHomeFolder(string contex)
+public string contexHomeFolder(string context)
 ```
 
 #### Parameters
 
-`contex` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`context` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -89,4 +101,4 @@ public string contexHomeFolder(string contex)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # fsCommandStatus
 
 Namespace: FAST.Core.FileSystem
+
+Status codes for file system commands.
 
 ```csharp
 public enum fsCommandStatus
@@ -17,15 +19,15 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/system.icom
 
 | Name | Value | Description |
 | --- | --: | --- |
-| success | 0 |  |
-| notFound | -2 |  |
-| alreadyExists | -3 |  |
-| rootFileAccessProhibited | -4 |  |
-| emptyArgument | -5 |  |
-| destinationDoesNotExists | -10 |  |
-| expectedFile | -11 |  |
-| expectedFolder | -12 |  |
+| success | 0 | The operation completed successfully. |
+| notFound | -2 | A Not Found error occurred. |
+| alreadyExists | -3 | The item already exists. |
+| rootFileAccessProhibited | -4 | Access to the root file is prohibited. |
+| emptyArgument | -5 | An argument was empty or null. |
+| destinationDoesNotExists | -10 | An destination item does not exists, error occurred. |
+| expectedFile | -11 | The item is not of the expected type (file or folder). |
+| expectedFolder | -12 | The item is not of the expected type (file or folder). |
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

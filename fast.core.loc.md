@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # loc
 
 Namespace: FAST.Core
+
+Localization helper class
 
 ```csharp
 public class loc
@@ -151,4 +153,4 @@ public static DateTime utcToLocaltime(DateTime utcDateTime)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

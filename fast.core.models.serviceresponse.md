@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -190,4 +190,4 @@ public static void exceptionToError(Exception ex, serviceResponse response)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

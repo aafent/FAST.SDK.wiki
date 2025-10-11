@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # genericsHelper
 
 Namespace: FAST.Core
+
+A collection of helper methods for generics
 
 ```csharp
 public static class genericsHelper
@@ -17,6 +19,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **initializeArray&lt;T&gt;(Int32)**
 
+Initialize an array of objects of type T
+
 ```csharp
 public static T[] initializeArray<T>(int length)
 ```
@@ -24,16 +28,21 @@ public static T[] initializeArray<T>(int length)
 #### Type Parameters
 
 `T`<br>
+Type
 
 #### Parameters
 
 `length` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+The initial Length
 
 #### Returns
 
 T[]<br>
+The initialized array
 
 ### **initializeArrayWithDefault&lt;T&gt;(Int32)**
+
+Initialize an array of objects of type T with default values
 
 ```csharp
 public static T[] initializeArrayWithDefault<T>(int length)
@@ -42,16 +51,21 @@ public static T[] initializeArrayWithDefault<T>(int length)
 #### Type Parameters
 
 `T`<br>
+Type
 
 #### Parameters
 
 `length` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+The initial Length
 
 #### Returns
 
 T[]<br>
+The initialized array
 
 ### **swap&lt;T&gt;(T&, T&)**
+
+Swap two values of type T
 
 ```csharp
 public static void swap<T>(T& input1, T& input2)
@@ -68,6 +82,8 @@ public static void swap<T>(T& input1, T& input2)
 `input2` T&<br>
 
 ### **tryToGetObjectByNameFromDictionary&lt;T&gt;(IDictionary&lt;String, Object&gt;, String, T&)**
+
+Try to get an object of type T from a dictionary by its name
 
 ```csharp
 public static bool tryToGetObjectByNameFromDictionary<T>(IDictionary<string, object> TempData, string variableName, T& model)
@@ -90,6 +106,8 @@ public static bool tryToGetObjectByNameFromDictionary<T>(IDictionary<string, obj
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **toListOfDictionaries&lt;TKey, TValue&gt;(Dictionary`2[])**
+
+Convert an array of dictionaries to a list of dictionaries
 
 ```csharp
 public static List<Dictionary<TKey, TValue>> toListOfDictionaries<TKey, TValue>(Dictionary`2[] dictionaries)
@@ -189,4 +207,4 @@ IEnumerable&lt;T&gt;<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

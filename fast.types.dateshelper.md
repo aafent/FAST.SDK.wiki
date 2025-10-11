@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -820,4 +820,4 @@ Datetime
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

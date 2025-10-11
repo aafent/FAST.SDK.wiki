@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -132,4 +132,4 @@ public bool isBetween(DateTime date)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

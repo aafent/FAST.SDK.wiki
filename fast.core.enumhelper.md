@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -259,4 +259,4 @@ Enumeration of the input Type. The source of empty
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

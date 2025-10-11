@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # IfileManagmentAdapter
 
 Namespace: FAST.Core.FileSystem
+
+Interface for file management operations such as browsing, creating, renaming, deleting, and copying files and folders.
 
 ```csharp
 public interface IfileManagmentAdapter : FAST.Core.Models.IerrorCarrier, FAST.Core.Models.IerrorQuestion, FAST.Core.Models.ImultiErrorCarrier
@@ -17,6 +19,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 
 ### **browseFolder(String, String)**
 
+Browse a folder and return its contents based on the specified pattern.
+
 ```csharp
 IEnumerable<IfileSystemEntityModel> browseFolder(string folderPath, string browsePattern)
 ```
@@ -24,14 +28,18 @@ IEnumerable<IfileSystemEntityModel> browseFolder(string folderPath, string brows
 #### Parameters
 
 `folderPath` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+Path to the folder
 
 `browsePattern` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+Files pattern to browse
 
 #### Returns
 
 [IEnumerable&lt;IfileSystemEntityModel&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
 
 ### **createFolder(String, String)**
+
+Create a new folder in the specified path.
 
 ```csharp
 void createFolder(string folderPath, string newFolderName)
@@ -45,6 +53,8 @@ void createFolder(string folderPath, string newFolderName)
 
 ### **renameFileOrFolder(String, String)**
 
+Rename a file or folder to a new name.
+
 ```csharp
 void renameFileOrFolder(string itemPathToRename, string newName)
 ```
@@ -57,6 +67,8 @@ void renameFileOrFolder(string itemPathToRename, string newName)
 
 ### **deleteFileOrFolder(String)**
 
+Delete a file or folder at the specified path.
+
 ```csharp
 void deleteFileOrFolder(string itemPathToDelete)
 ```
@@ -66,6 +78,8 @@ void deleteFileOrFolder(string itemPathToDelete)
 `itemPathToDelete` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **copyFileToMemoryStreamAsync(String, MemoryStream)**
+
+Copy a file from the source path to the destination path.
 
 ```csharp
 Task copyFileToMemoryStreamAsync(string filePathToDownload, MemoryStream memoryStream)
@@ -83,6 +97,8 @@ Task copyFileToMemoryStreamAsync(string filePathToDownload, MemoryStream memoryS
 
 ### **getFileStream(String, String)**
 
+Get a file stream for the specified destination folder and untrusted file name.
+
 ```csharp
 FileStream getFileStream(string destinationFolderPath, string untrustedFileName)
 ```
@@ -99,4 +115,4 @@ FileStream getFileStream(string destinationFolderPath, string untrustedFileName)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

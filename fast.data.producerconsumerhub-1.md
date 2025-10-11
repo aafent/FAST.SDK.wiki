@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -66,4 +66,4 @@ Task&lt;TData&gt;<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

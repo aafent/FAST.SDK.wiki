@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -207,4 +207,4 @@ public static timeStampSpan timeStampSpanFromYMD(string YMD)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

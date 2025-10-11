@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # baseSerializer
 
 Namespace: FAST.Core
+
+Base serializer class to handle XML and JSON serialization and deserialization
 
 ```csharp
 public class baseSerializer
@@ -155,4 +157,4 @@ T<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # synonymsAttribute
 
 Namespace: FAST.Core
+
+Attribute to define synonyms for a property or field in a class.
 
 ```csharp
 public class synonymsAttribute : System.Attribute
@@ -16,6 +18,8 @@ Attributes [SerializableAttribute](https://docs.microsoft.com/en-us/dotnet/api/s
 ## Fields
 
 ### **columnNames**
+
+Array of synonyms for the property or field.
 
 ```csharp
 public String[] columnNames;
@@ -37,6 +41,8 @@ public object TypeId { get; }
 
 ### **synonymsAttribute(String[])**
 
+Constructor to initialize the synonyms attribute with an array of column names.
+
 ```csharp
 public synonymsAttribute(String[] columnNames)
 ```
@@ -47,4 +53,4 @@ public synonymsAttribute(String[] columnNames)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

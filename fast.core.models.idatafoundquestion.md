@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -24,4 +24,4 @@ public abstract bool dataNotFound { get; set; }
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

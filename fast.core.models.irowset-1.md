@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -31,4 +31,4 @@ List&lt;T&gt;<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

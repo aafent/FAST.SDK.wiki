@@ -48,6 +48,8 @@
 
 [defaultFASTGlobalsVer2Abstract](./fast.core.defaultfastglobalsver2abstract)
 
+[dynamicInvocation](./fast.core.dynamicinvocation)
+
 [dynamicInvokation](./fast.core.dynamicinvokation)
 
 [emptyObject](./fast.core.emptyobject)
@@ -160,6 +162,8 @@
 
 [baseFileSystemContexManager](./fast.core.filesystem.basefilesystemcontexmanager)
 
+[baseFileSystemContextManager](./fast.core.filesystem.basefilesystemcontextmanager)
+
 [fsCommandStatus](./fast.core.filesystem.fscommandstatus)
 
 [IfileManagmentAdapter](./fast.core.filesystem.ifilemanagmentadapter)
@@ -192,6 +196,8 @@
 
 [IcommonInRowData](./fast.core.models.icommoninrowdata)
 
+[IconsumerNormalization](./fast.core.models.iconsumernormalization)
+
 [IdataFoundQuestion](./fast.core.models.idatafoundquestion)
 
 [IerrorCarrier](./fast.core.models.ierrorcarrier)
@@ -204,6 +210,8 @@
 
 [ImultiErrorCarrier](./fast.core.models.imultierrorcarrier)
 
+[IproducerNormalization](./fast.core.models.iproducernormalization)
+
 [IRow&lt;T&gt;](./fast.core.models.irow-1)
 
 [Irowset&lt;T&gt;](./fast.core.models.irowset-1)
@@ -215,12 +223,6 @@
 [rowsResponse&lt;T&gt;](./fast.core.models.rowsresponse-1)
 
 [serviceResponse](./fast.core.models.serviceresponse)
-
-## FAST.Core.Models.Core
-
-[IconsumerNormalization](./fast.core.models.core.iconsumernormalization)
-
-[IproducerNormalization](./fast.core.models.core.iproducernormalization)
 
 ## FAST.Data
 

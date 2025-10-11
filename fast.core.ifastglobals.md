@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -99,4 +99,4 @@ string, A real file path
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

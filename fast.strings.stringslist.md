@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -231,4 +231,4 @@ public static bool containsInList(string stringList, string delimiter, string al
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

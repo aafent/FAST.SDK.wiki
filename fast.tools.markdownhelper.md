@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -110,4 +110,4 @@ String, the content without the markdown tags
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

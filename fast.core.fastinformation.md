@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -110,4 +110,4 @@ public static string appCurrentVersion()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

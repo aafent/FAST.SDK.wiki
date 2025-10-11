@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -134,4 +134,4 @@ The output object
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

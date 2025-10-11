@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -37,4 +37,4 @@ public abstract string extendedErrorText { get; set; }
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

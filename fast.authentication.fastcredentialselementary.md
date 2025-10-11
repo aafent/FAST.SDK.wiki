@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -113,4 +113,4 @@ A valid token
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

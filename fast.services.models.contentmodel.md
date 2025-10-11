@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -45,4 +45,4 @@ public contentModel()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

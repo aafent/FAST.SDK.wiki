@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -905,4 +905,4 @@ true if the value parameter equals the value of this instance; otherwise, false.
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

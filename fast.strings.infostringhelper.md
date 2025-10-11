@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -93,4 +93,4 @@ public static string infAdd(string infoBuffer, string infoName, object infoValue
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

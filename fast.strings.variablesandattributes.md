@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -229,4 +229,4 @@ public IEnumerable<FastKeyValuePair<string, string>> getAssignmentsAsKeyValuePai
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

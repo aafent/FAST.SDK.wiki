@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -43,7 +43,7 @@ public serializer(IFastGlobals globals)
 ### **serialize(T, Enum, String)**
 
 ```csharp
-public void serialize(T objectToSerialize, Enum file, string contexDescription)
+public void serialize(T objectToSerialize, Enum file, string contextDescription)
 ```
 
 #### Parameters
@@ -52,12 +52,12 @@ public void serialize(T objectToSerialize, Enum file, string contexDescription)
 
 `file` [Enum](https://docs.microsoft.com/en-us/dotnet/api/system.enum)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **serialize(T, Enum, Enum, String)**
 
 ```csharp
-public void serialize(T objectToSerialize, Enum file, Enum version, string contexDescription)
+public void serialize(T objectToSerialize, Enum file, Enum version, string contextDescription)
 ```
 
 #### Parameters
@@ -68,12 +68,12 @@ public void serialize(T objectToSerialize, Enum file, Enum version, string conte
 
 `version` [Enum](https://docs.microsoft.com/en-us/dotnet/api/system.enum)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **serialize(T, Enum, String, String)**
 
 ```csharp
-public void serialize(T objectToSerialize, Enum location, string fileName, string contexDescription)
+public void serialize(T objectToSerialize, Enum location, string fileName, string contextDescription)
 ```
 
 #### Parameters
@@ -84,12 +84,12 @@ public void serialize(T objectToSerialize, Enum location, string fileName, strin
 
 `fileName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **serialize(T, String, String)**
 
 ```csharp
-public void serialize(T objectToSerialize, string fullPathName, string contexDescription)
+public void serialize(T objectToSerialize, string fullPathName, string contextDescription)
 ```
 
 #### Parameters
@@ -98,19 +98,19 @@ public void serialize(T objectToSerialize, string fullPathName, string contexDes
 
 `fullPathName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **deserialize(Enum, String)**
 
 ```csharp
-public T deserialize(Enum file, string contexDescription)
+public T deserialize(Enum file, string contextDescription)
 ```
 
 #### Parameters
 
 `file` [Enum](https://docs.microsoft.com/en-us/dotnet/api/system.enum)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -119,7 +119,7 @@ T<br>
 ### **deserialize(Enum, Enum, String)**
 
 ```csharp
-public T deserialize(Enum file, Enum version, string contexDescription)
+public T deserialize(Enum file, Enum version, string contextDescription)
 ```
 
 #### Parameters
@@ -128,7 +128,7 @@ public T deserialize(Enum file, Enum version, string contexDescription)
 
 `version` [Enum](https://docs.microsoft.com/en-us/dotnet/api/system.enum)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -137,7 +137,7 @@ T<br>
 ### **deserialize(Enum, String, String)**
 
 ```csharp
-public T deserialize(Enum location, string fileName, string contexDescription)
+public T deserialize(Enum location, string fileName, string contextDescription)
 ```
 
 #### Parameters
@@ -146,7 +146,7 @@ public T deserialize(Enum location, string fileName, string contexDescription)
 
 `fileName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -155,14 +155,14 @@ T<br>
 ### **deserialize(String, String)**
 
 ```csharp
-public T deserialize(string fullpathName, string contexDescription)
+public T deserialize(string fullpathName, string contextDescription)
 ```
 
 #### Parameters
 
 `fullpathName` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -219,7 +219,7 @@ public void bindFastGlobalsTo(IFastGlobalsSupport otherObject)
 ### **serializeToFile(T, String, String)**
 
 ```csharp
-public static void serializeToFile(T obj, string filePath, string contexDescription)
+public static void serializeToFile(T obj, string filePath, string contextDescription)
 ```
 
 #### Parameters
@@ -228,19 +228,19 @@ public static void serializeToFile(T obj, string filePath, string contexDescript
 
 `filePath` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 ### **deserializeFromFile(String, String)**
 
 ```csharp
-public static T deserializeFromFile(string filePath, string contexDescription)
+public static T deserializeFromFile(string filePath, string contextDescription)
 ```
 
 #### Parameters
 
 `filePath` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
-`contexDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+`contextDescription` [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
 
 #### Returns
 
@@ -248,4 +248,4 @@ T<br>
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

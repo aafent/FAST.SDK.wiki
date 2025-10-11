@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -442,4 +442,4 @@ System.String.
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -36,6 +36,8 @@ public List<string> buffers;
 
 ### **variables**
 
+The internal list of variables
+
 ```csharp
 public List<stringsPair> variables;
 ```
@@ -63,6 +65,8 @@ public List<string> variablesUsed { get; private set; }
 [List&lt;String&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)<br>
 
 ### **wasQuotableType**
+
+Indicates if the last set variable was of a quotable type (string, datetime)
 
 ```csharp
 public bool wasQuotableType { get; set; }
@@ -449,4 +453,4 @@ public string substitute(string commandsSyntax, string input)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

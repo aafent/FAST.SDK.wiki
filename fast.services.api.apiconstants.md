@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -41,4 +41,4 @@ public static string routeForInvokation;
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

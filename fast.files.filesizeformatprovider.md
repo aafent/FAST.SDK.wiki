@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -104,4 +104,4 @@ The string representation of the value of `arg`, formatted as specified by `form
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

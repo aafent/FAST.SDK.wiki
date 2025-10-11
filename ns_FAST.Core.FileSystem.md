@@ -11,7 +11,7 @@ Name space **FAST.Core.FileSystem** contains the following objects:
 
 | Object name                | Signature                | Description              |
 |:---------------------------|:-------------------------|:-------------------------|
-| [baseFileSystemContexManager2 ](./fast.core.filesystem.basefilesystemcontexmanager2) | `` | #### Caution  Use baseFileSystemContextManager instead  ---  | 
+| [baseFileSystemContexManager ](./fast.core.filesystem.basefilesystemcontexmanager) | `` | #### Caution  Use baseFileSystemContextManager instead  ---  | 
 | [baseFileSystemContextManager ](./fast.core.filesystem.basefilesystemcontextmanager) | `public abstract class baseFileSystemContextManager ` | Base class to manage file system contexts, providing methods to interact with different file system entities.  | 
 | [fsCommandStatus ](./fast.core.filesystem.fscommandstatus) | `public enum fsCommandStatus ` | Status codes for file system commands.  | 
 | [IfileManagmentAdapter ](./fast.core.filesystem.ifilemanagmentadapter) | `` | Interface for file management operations such as browsing, creating, renaming, deleting, and copying files and folders.  | 

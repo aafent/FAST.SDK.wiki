@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -22,4 +22,4 @@ public ExpandoJSONConverter()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

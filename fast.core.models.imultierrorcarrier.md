@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -27,4 +27,4 @@ public abstract List<string> errors { get; set; }
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

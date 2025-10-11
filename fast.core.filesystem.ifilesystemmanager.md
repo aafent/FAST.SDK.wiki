@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # IfileSystemManager
 
 Namespace: FAST.Core.FileSystem
+
+Interface for managing file system operations.
 
 ```csharp
 public interface IfileSystemManager
@@ -330,4 +332,4 @@ fsCommandStatus writeToTextFile(string destinationFolder, string fileName, strin
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -56,4 +56,4 @@ ISession getSession(IFastGlobals globals)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -62,4 +62,4 @@ If the `inputDate` could not be parsed into a [DateTime](https://docs.microsoft.
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -98,4 +98,4 @@ string getTemporaryFileName()
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

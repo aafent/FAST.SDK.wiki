@@ -1,10 +1,12 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
 # toDoAttribute
 
 Namespace: FAST.Core
+
+Attribute to mark code that needs to be done
 
 ```csharp
 public class toDoAttribute : System.Attribute
@@ -16,6 +18,8 @@ Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/ap
 ## Properties
 
 ### **note**
+
+Note about what needs to be done
 
 ```csharp
 public string note { get; set; }
@@ -39,11 +43,15 @@ public object TypeId { get; }
 
 ### **toDoAttribute()**
 
+Constructor
+
 ```csharp
 public toDoAttribute()
 ```
 
 ### **toDoAttribute(String)**
+
+Constructor with note
 
 ```csharp
 public toDoAttribute(string note)
@@ -55,4 +63,4 @@ public toDoAttribute(string note)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

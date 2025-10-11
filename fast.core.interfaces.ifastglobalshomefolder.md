@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -30,4 +30,4 @@ public abstract string homeFolder { get; }
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -65,4 +65,4 @@ String, The Relative Real Path of a Folder
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

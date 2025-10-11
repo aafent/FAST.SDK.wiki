@@ -1,4 +1,4 @@
-[`< Back`](./index)
+[`< Back`](./)
 
 ---
 
@@ -44,4 +44,4 @@ public static errorTypes loggingLevelToErrorType(levels level)
 
 ---
 
-[`< Back`](./index)
+[`< Back`](./)

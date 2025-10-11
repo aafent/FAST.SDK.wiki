@@ -1,9 +1,15 @@
 FAST SDK - It is the organization's unified software development toolkit. It provides a collection of pre-built functions, helpers, and common patterns for shared tasks across all our software projects. Its goal is to increase code quality and readability while significantly reducing development time.
 
-* [About Project FAST.MinimalSDK](./FAST.MinimalSDK)
+| Project          | Description                   | Dependencies |
+|:-----------------|:------------------------------|:------------ | 
+| [FAST.MinimalSDK](./FAST.MinimalSDK)  | Identify the core, essential elements of FAST that function without relying on external packages | None |
+| FAST.SDK         | **NOT LISTED YET.** The complete SDK, containing the entire codebase and providing essential helpers and design patterns for application development | | 
+| FAST.LegacySDK   | **NOT LISTED YET.** The complete FAST codebase, including legacy and obsolete components, is included for backward compatibility |   | 
+| FAST.ServicesSDK | **NOT LISTED YET.** The SDK that provides access to FAST.Services directly via code, bypassing external API calls |   |
+
 
 ---
-## Technical Docuent Per Namespace
+## Technical Document Per Namespace
 
 Multiple project (currently only the FAST.MinimalSDK is available) are enritching the following Namespaces 
 
@@ -32,6 +38,6 @@ Multiple project (currently only the FAST.MinimalSDK is available) are enritchin
 
 
 
-* [Technical Documentation](./index)
+* [Index of Technical Documentation for FAST.MinimalSDK](./index)
 
 .

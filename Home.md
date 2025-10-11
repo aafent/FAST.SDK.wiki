@@ -19,8 +19,6 @@ Multiple project (currently only the FAST.MinimalSDK is available) are enritchin
 | :------------------- | -------------------------------- | --------------------------- | :-------------------- |
 | [FAST.Core](./ns_fast.core)            | The Core FAST object and helpers | [FAST.Core.FileSystem](./ns_fast.core.filesystem)        | Filesystem specific object |
 | [FAST.Core.Interfaces](./ns_fast.core.interfaces) | Interfaces used by all FAST      | [FAST.Core.Models](./ns_fast.core.models)            | Models for standarization of common tasks |
-|                      |                                  | [FAST.Core.Models.Core](./ns_fast.models.core)       | Models for standarization of common tasks | 
-
 
 **More namespaces:**
 

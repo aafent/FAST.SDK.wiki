@@ -34,11 +34,12 @@ Name space **FAST.Core** contains the following objects:
 | [FastKeyValuePair&lt;TKey, TValue&gt; ](./fast.core.fastkeyvaluepair-2) | `` | Based on | 
 | [fastKeyValuePair_Extensions ](./fast.core.fastkeyvaluepair_extensions) | `public static class fastKeyValuePair_Extensions ` | Extension methods for [FastKeyValuePair&lt;TKey, TValue&gt;](./fast.core.fastkeyvaluepair-2)  | 
 | [fastLocations ](./fast.core.fastlocations) | `public enum fastLocations ` | FAST File Locations  | 
-| [baseFileSystemContexManager ](./fast.core.filesystem.basefilesystemcontexmanager) | `public abstract class baseFileSystemContexManager ` |  | 
-| [fsCommandStatus ](./fast.core.filesystem.fscommandstatus) | `public enum fsCommandStatus ` |  | 
-| [IfileManagmentAdapter ](./fast.core.filesystem.ifilemanagmentadapter) | `` |  | 
+| [baseFileSystemContexManager2 ](./fast.core.filesystem.basefilesystemcontexmanager2) | `` | #### Caution  Use baseFileSystemContextManager instead  ---  | 
+| [baseFileSystemContextManager ](./fast.core.filesystem.basefilesystemcontextmanager) | `public abstract class baseFileSystemContextManager ` | Base class to manage file system contexts, providing methods to interact with different file system entities.  | 
+| [fsCommandStatus ](./fast.core.filesystem.fscommandstatus) | `public enum fsCommandStatus ` | Status codes for file system commands.  | 
+| [IfileManagmentAdapter ](./fast.core.filesystem.ifilemanagmentadapter) | `` | Interface for file management operations such as browsing, creating, renaming, deleting, and copying files and folders.  | 
 | [IfileSystemEntityModel ](./fast.core.filesystem.ifilesystementitymodel) | `public interface IfileSystemEntityModel ` |  | 
-| [IfileSystemManager ](./fast.core.filesystem.ifilesystemmanager) | `public interface IfileSystemManager ` |  | 
+| [IfileSystemManager ](./fast.core.filesystem.ifilesystemmanager) | `public interface IfileSystemManager ` | Interface for managing file system operations.  | 
 | [IlibraryItem ](./fast.core.filesystem.ilibraryitem) | `public interface IlibraryItem ` | Interface for classes that are supporting library items  | 
 | [libraryItem ](./fast.core.filesystem.libraryitem) | `public class libraryItem : IlibraryItem ` | Library items main class  | 
 | [genericsHelper ](./fast.core.genericshelper) | `public static class genericsHelper ` |  | 
@@ -66,8 +67,6 @@ Name space **FAST.Core** contains the following objects:
 | [keyValuePairCollection&lt;KType, VType&gt; ](./fast.core.keyvaluepaircollection-2) | `` |  | 
 | [listTypes ](./fast.core.listtypes) | `public enum listTypes ` |  | 
 | [loc ](./fast.core.loc) | `public class loc ` |  | 
-| [IconsumerNormalization ](./fast.core.models.core.iconsumernormalization) | `public interface IconsumerNormalization ` |  | 
-| [IproducerNormalization ](./fast.core.models.core.iproducernormalization) | `public interface IproducerNormalization ` |  | 
 | [elementaryErrorContainer ](./fast.core.models.elementaryerrorcontainer) | `` |  | 
 | [elementaryMultiErrorContainer ](./fast.core.models.elementarymultierrorcontainer) | `` |  | 
 | [errorItem ](./fast.core.models.erroritem) | `` |  | 
@@ -75,12 +74,14 @@ Name space **FAST.Core** contains the following objects:
 | [errorsContainer ](./fast.core.models.errorscontainer) | `` |  | 
 | [errorTypes ](./fast.core.models.errortypes) | `public enum errorTypes ` |  | 
 | [IcommonInRowData ](./fast.core.models.icommoninrowdata) | `public interface IcommonInRowData ` |  | 
+| [IconsumerNormalization ](./fast.core.models.iconsumernormalization) | `public interface IconsumerNormalization ` | implements a consumer normalization method  | 
 | [IdataFoundQuestion ](./fast.core.models.idatafoundquestion) | `public interface IdataFoundQuestion ` |  | 
 | [IerrorCarrier ](./fast.core.models.ierrorcarrier) | `` |  | 
 | [IerrorExtractor ](./fast.core.models.ierrorextractor) | `public interface IerrorExtractor ` |  | 
 | [IErrorItem ](./fast.core.models.ierroritem) | `public interface IErrorItem ` |  | 
 | [IerrorQuestion ](./fast.core.models.ierrorquestion) | `public interface IerrorQuestion ` | Interface to implement the property hasError  | 
 | [ImultiErrorCarrier ](./fast.core.models.imultierrorcarrier) | `` |  | 
+| [IproducerNormalization ](./fast.core.models.iproducernormalization) | `public interface IproducerNormalization ` | Implement a producer normalization method  | 
 | [IRow&lt;T&gt; ](./fast.core.models.irow-1) | `` |  | 
 | [Irowset&lt;T&gt; ](./fast.core.models.irowset-1) | `` |  | 
 | [IserviceResponse ](./fast.core.models.iserviceresponse) | `` |  | 

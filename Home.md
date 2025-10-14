@@ -3,6 +3,7 @@ FAST SDK - It is the organization's unified software development toolkit. It pro
 | Project          | Description                   | Dependencies |
 |:-----------------|:------------------------------|:------------ | 
 | [FAST.MinimalSDK](./FAST.MinimalSDK)  | Identify the core, essential elements of FAST that function without relying on external packages | None |
+| FAST.DatabaseSDK | **NOT LISTED YET.** It is the MinimalSDK with Database SDK, replacement of the entity framework. It is doing less but more close to the database level, still via classes for the database objects. | More ADO Sql libraries | 
 | FAST.SDK         | **NOT LISTED YET.** The complete SDK, containing the entire codebase and providing essential helpers and design patterns for application development | | 
 | FAST.LegacySDK   | **NOT LISTED YET.** The complete FAST codebase, including legacy and obsolete components, is included for backward compatibility |   | 
 | FAST.ServicesSDK | **NOT LISTED YET.** The SDK that provides access to FAST.Services directly via code, bypassing external API calls |   |
